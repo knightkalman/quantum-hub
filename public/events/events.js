@@ -69,10 +69,33 @@ function setFeedMessage({ label, heading, description, foot }) {
   `;
 }
 
+function sortEventsByNearest(list) {
+  return [...list].sort((a, b) => {
+    const da = a.publication_date || "";
+    const db = b.publication_date || "";
+    const aUpcoming = !da || da >= referenceDateIso;
+    const bUpcoming = !db || db >= referenceDateIso;
+
+    if (aUpcoming !== bUpcoming) {
+      return aUpcoming ? -1 : 1;
+    }
+    if (!da && !db) return 0;
+    if (!da) return 1;
+    if (!db) return -1;
+
+    if (aUpcoming) {
+      return da.localeCompare(db);
+    }
+    return db.localeCompare(da);
+  });
+}
+
 function renderEvents() {
   if (feedError) return;
 
-  const visible = events.filter((ev) => matchesLocation(ev) && matchesTimeframe(ev));
+  const visible = sortEventsByNearest(
+    events.filter((ev) => matchesLocation(ev) && matchesTimeframe(ev))
+  );
   filterStatus.textContent = `Showing ${visible.length} quantum conferences and events.`;
 
   if (!visible.length) {

@@ -70,7 +70,19 @@ async function loadHomePreviews() {
         eventsCountEl.textContent = String(items.length);
       }
       if (eventsContainer) {
-        const top = items.slice(0, 5);
+        const todayIso = new Date().toISOString().slice(0, 10);
+        const sorted = [...items].sort((a, b) => {
+          const da = a.publication_date || "";
+          const db = b.publication_date || "";
+          const aUp = !da || da >= todayIso;
+          const bUp = !db || db >= todayIso;
+          if (aUp !== bUp) return aUp ? -1 : 1;
+          if (!da && !db) return 0;
+          if (!da) return 1;
+          if (!db) return -1;
+          return aUp ? da.localeCompare(db) : db.localeCompare(da);
+        });
+        const top = sorted.slice(0, 5);
         eventsContainer.innerHTML = top
           .map(
             (item) => `
