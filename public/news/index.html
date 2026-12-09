@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#050814">
     <meta
       name="description"
-      content="Source-led news feed tracking quantum computing, quantum physics, quantum mechanics, and quantum-AI breakthroughs."
+      content="Latest news and research on quantum computing, quantum physics, quantum mechanics, and quantum AI."
     >
     <title>Quantum News — Quantum Hub</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -34,8 +34,8 @@
           <a href="./" aria-current="page">Quantum News</a>
           <a href="../events/">Conferences &amp; Events</a>
           <a href="../mission/">Our Mission</a>
-          <a href="../#highlines">Quantum Stack</a>
-          <a href="../#pillars">Research Pillars</a>
+          <a href="../#highlines">Big Picture</a>
+          <a href="../#pillars">Key Topics</a>
         </nav>
         <a class="header-cta" href="../events/">Explore Events <span aria-hidden="true">→</span></a>
       </div>
@@ -44,33 +44,33 @@
     <main id="main" class="shell">
       <section class="news-hero" aria-labelledby="page-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> The Quantum Hub Telemetry</p>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Quantum Hub Newsroom</p>
           <h1 id="page-title">Quantum,<br><em>in the news.</em></h1>
-          <p class="hero-lede">Peer-reviewed papers, arXiv preprints, and industry breakthroughs across quantum computing, physics, mechanics, and AI.</p>
-          <p class="hero-description">Every headline links directly to its primary publisher or preprint archive — Nature Physics, npj Quantum Information, arXiv quant-ph, Quanta Magazine, Phys.org, The Quantum Insider, and Quantum Computing Report.</p>
+          <p class="hero-lede">Science stories, new studies, and breakthroughs across quantum computing, physics, and AI.</p>
+          <p class="hero-description">Every headline links straight to its original publisher — including Nature Physics, Quanta Magazine, Phys.org, arXiv, The Quantum Insider, and Quantum Computing Report.</p>
         </div>
-        <aside class="editorial-card" aria-label="Editorial approach">
+        <aside class="editorial-card" aria-label="Trusted sources">
           <span class="editorial-star" aria-hidden="true">◈</span>
-          <p class="editorial-kicker">Source-led verification</p>
-          <h2>Primary papers.<br><em>Zero hype.</em></h2>
-          <p>Automated daily collection with strict domain allowlists and direct attribution to original scientific publishers.</p>
-          <span class="editorial-index">QUANTUM HUB / TELEMETRY</span>
+          <p class="editorial-kicker">Trusted sources</p>
+          <h2>Real science.<br><em>Zero hype.</em></h2>
+          <p>Updated daily from respected science magazines, peer-reviewed journals, and public research archives.</p>
+          <span class="editorial-index">QUANTUM HUB / NEWSROOM</span>
         </aside>
       </section>
 
       <section class="feed-section" id="latest" aria-labelledby="latest-title">
         <div class="feed-heading">
           <div>
-            <p class="eyebrow"><span class="eyebrow-dot"></span> Live Research Stream</p>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Live News Feed</p>
             <h2 id="latest-title">The latest <em>breakthroughs.</em></h2>
           </div>
-          <p id="feed-freshness" class="feed-freshness">Feed status: loading source metadata.</p>
+          <p id="feed-freshness" class="feed-freshness">Feed status: loading stories.</p>
         </div>
 
-        <div class="filter-bar" aria-label="Filter stories by category">
+        <div class="filter-bar" aria-label="Filter stories by topic">
           <div class="filter-group">
-            <span class="filter-label">Domain</span>
-            <div class="filter-options" role="group" aria-label="News category">
+            <span class="filter-label">Topic</span>
+            <div class="filter-options" role="group" aria-label="News topic">
               <button class="filter-button is-active" type="button" data-category="all" aria-pressed="true">All topics</button>
               <button class="filter-button" type="button" data-category="quantum_computing" aria-pressed="false">Quantum Computing</button>
               <button class="filter-button" type="button" data-category="quantum_physics" aria-pressed="false">Quantum Physics</button>
@@ -78,35 +78,35 @@
               <button class="filter-button" type="button" data-category="quantum_ai" aria-pressed="false">Quantum &amp; AI</button>
             </div>
           </div>
-          <input id="news-search" class="search-input" type="search" placeholder="Search qubits, QEC, AI, photonics..." aria-label="Search quantum news">
+          <input id="news-search" class="search-input" type="search" placeholder="Search computing, AI, physics, light..." aria-label="Search quantum news">
         </div>
 
         <p class="sr-only" id="filter-status" aria-live="polite" aria-atomic="true"></p>
         <div class="story-list" id="story-list" aria-live="polite" aria-busy="true">
           <div class="feed-message" id="feed-message">
-            <p class="eyebrow">Source roundup</p>
-            <h3>Loading collected headlines.</h3>
-            <p>Source metadata and original article links will appear here.</p>
+            <p class="eyebrow">News roundup</p>
+            <h3>Loading latest headlines.</h3>
+            <p>Articles and direct publisher links will appear here.</p>
           </div>
         </div>
       </section>
 
       <section class="category-guide" aria-labelledby="guide-title">
         <div class="guide-heading">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Four Research Domains</p>
-          <h2 id="guide-title">Deep physics.<br><em>Convergent intelligence.</em></h2>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Four Main Topics</p>
+          <h2 id="guide-title">Deep science.<br><em>Explained simply.</em></h2>
         </div>
         <div class="guide-grid">
-          <article><span class="guide-number">01</span><h3>Quantum Computing</h3><p>Fault-tolerant error correction, logical qubits, qLDPC codes, superconducting &amp; neutral-atom QPUs.</p></article>
-          <article><span class="guide-number">02</span><h3>Quantum Physics</h3><p>Quantum optics, photonics, condensed matter, topological phases, and quantum sensing.</p></article>
-          <article><span class="guide-number">03</span><h3>Quantum Mechanics</h3><p>Wavefunction dynamics, decoherence, Bell tests, many-body systems, and quantum foundations.</p></article>
-          <article><span class="guide-number">04</span><h3>Quantum &amp; AI</h3><p>Quantum machine learning, AI-driven QEC decoders, neural quantum states, and hybrid workflows.</p></article>
+          <article><span class="guide-number">01</span><h3>Quantum Computing</h3><p>Building faster, more reliable quantum chips and fixing tiny errors so they can solve real-world problems.</p></article>
+          <article><span class="guide-number">02</span><h3>Quantum Physics</h3><p>Experiments with light, new materials, and ultra-sensitive tools that measure the world at atomic scale.</p></article>
+          <article><span class="guide-number">03</span><h3>Quantum Mechanics</h3><p>The fundamental rules of how tiny particles behave, link together, and react across distance.</p></article>
+          <article><span class="guide-number">04</span><h3>Quantum &amp; AI</h3><p>How artificial intelligence helps run quantum hardware, and how quantum computers could supercharge AI.</p></article>
         </div>
       </section>
 
-      <section class="news-disclaimer" aria-label="Scientific discovery disclaimer">
+      <section class="news-disclaimer" aria-label="Science discovery note">
         <span aria-hidden="true">◈</span>
-        <p>Quantum Hub indexes public scientific metadata and preprints for research discovery. Preprints on arXiv have not necessarily completed peer review.</p>
+        <p>Quantum Hub gathers public science headlines for easy discovery. Early research papers (such as those on arXiv) may still be awaiting formal review by other scientists.</p>
       </section>
     </main>
 
