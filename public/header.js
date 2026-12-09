@@ -2,13 +2,23 @@
   const header = document.querySelector(".site-header");
   if (!header) return;
 
-  let lastScrollY = window.scrollY || 0;
+  const getScrollY = () =>
+    Math.max(
+      0,
+      window.scrollY ||
+        window.pageYOffset ||
+        document.documentElement.scrollTop ||
+        document.body.scrollTop ||
+        0
+    );
+
+  let lastScrollY = getScrollY();
   let ticking = false;
-  const TOP_THRESHOLD = 56;
-  const DELTA_THRESHOLD = 6;
+  const TOP_THRESHOLD = 48;
+  const DELTA_THRESHOLD = 4;
 
   function updateHeader() {
-    const currentY = Math.max(0, window.scrollY || 0);
+    const currentY = getScrollY();
     const delta = currentY - lastScrollY;
 
     if (currentY <= TOP_THRESHOLD) {
@@ -26,16 +36,15 @@
     ticking = false;
   }
 
-  window.addEventListener(
-    "scroll",
-    () => {
-      if (!ticking) {
-        window.requestAnimationFrame(updateHeader);
-        ticking = true;
-      }
-    },
-    { passive: true }
-  );
+  function onScroll() {
+    if (!ticking) {
+      window.requestAnimationFrame(updateHeader);
+      ticking = true;
+    }
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  document.addEventListener("scroll", onScroll, { passive: true });
 
   header.addEventListener("focusin", () => {
     header.classList.remove("is-hidden");
