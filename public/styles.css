@@ -37,6 +37,7 @@ html {
   color: var(--text-primary);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 body {
@@ -61,6 +62,7 @@ body::before {
     linear-gradient(rgba(0, 240, 255, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(0, 240, 255, 0.035) 1px, transparent 1px);
   background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 35%, black 30%, transparent 80%);
   mask-image: radial-gradient(ellipse at 50% 35%, black 30%, transparent 80%);
   pointer-events: none;
   z-index: 0;
@@ -123,15 +125,18 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
+  padding-top: env(safe-area-inset-top, 0px);
   background: rgba(5, 8, 20, 0.84);
+  -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--border-subtle);
+  transform: translate3d(0, 0, 0);
   transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
   will-change: transform;
 }
 
 .site-header.is-hidden {
-  transform: translateY(-100%);
+  transform: translate3d(0, -100%, 0);
   pointer-events: none;
 }
 

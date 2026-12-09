@@ -2,15 +2,19 @@
   const header = document.querySelector(".site-header");
   if (!header) return;
 
-  const getScrollY = () =>
-    Math.max(
-      0,
+  const getScrollY = () => {
+    const raw =
       window.scrollY ||
-        window.pageYOffset ||
-        document.documentElement.scrollTop ||
-        document.body.scrollTop ||
-        0
+      window.pageYOffset ||
+      document.documentElement.scrollTop ||
+      document.body.scrollTop ||
+      0;
+    const maxScroll = Math.max(
+      0,
+      document.documentElement.scrollHeight - window.innerHeight
     );
+    return Math.min(Math.max(0, raw), maxScroll);
+  };
 
   let lastScrollY = getScrollY();
   let ticking = false;
@@ -20,6 +24,9 @@
   function updateHeader() {
     const currentY = getScrollY();
     const delta = currentY - lastScrollY;
+    const atBottom =
+      currentY > TOP_THRESHOLD &&
+      currentY + window.innerHeight >= document.documentElement.scrollHeight - 20;
 
     if (currentY <= TOP_THRESHOLD) {
       header.classList.remove("is-hidden");
@@ -27,7 +34,7 @@
     } else if (Math.abs(delta) >= DELTA_THRESHOLD) {
       if (delta > 0) {
         header.classList.add("is-hidden");
-      } else {
+      } else if (!atBottom) {
         header.classList.remove("is-hidden");
       }
       lastScrollY = currentY;
