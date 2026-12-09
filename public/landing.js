@@ -5,6 +5,63 @@ const CATEGORY_LABELS = {
   quantum_ai: "Quantum & AI",
 };
 
+const AREA_DETAILS = {
+  computing: {
+    kicker: "01 / QUANTUM COMPUTING",
+    title: "More Reliable Quantum Computers",
+    image: "./images/quantum-computing.jpg",
+    imageAlt: "Illustration of a glowing quantum processor inside a cryogenic chandelier",
+    summary:
+      "Regular computers store information as 1s and 0s. Quantum computers use quantum bits (qubits) that can explore many possibilities at the same time — making them great for designing new medicines, better batteries, and faster logistics.",
+    points: [
+      "Fixing mistakes automatically: Qubits are fragile, so engineers now group many physical qubits together to catch and fix errors as they happen.",
+      "Different ways to build a chip: Some teams use super-cold superconducting circuits, while others trap individual atoms with lasers or guide photons of light.",
+      "Moving from lab demos to real work: The focus has shifted from simply counting raw qubits to running longer, dependable calculations.",
+    ],
+    links: [
+      { label: "Read Quantum Computing News", href: "./news/", primary: true },
+      { label: "IBM Quantum Learning (Beginner Guide)", href: "https://learning.quantum.ibm.com/", external: true },
+      { label: "Google Quantum AI Overview", href: "https://quantumai.google/", external: true },
+    ],
+  },
+  physics: {
+    kicker: "02 / QUANTUM PHYSICS & MECHANICS",
+    title: "How the Tiny World Works",
+    image: "./images/quantum-physics.jpg",
+    imageAlt: "Illustration of two glowing entangled quantum particles linked by neon light waves",
+    summary:
+      "At the scale of atoms and light, nature follows surprising rules. Particles can act like waves, exist in blended states until measured, and stay linked across huge distances — a phenomenon called entanglement.",
+    points: [
+      "Linked across distance: Measuring one entangled particle instantly tells you about its partner, even miles away.",
+      "Ultra-sensitive sensors: Quantum physics powers atomic clocks, MRI scanners, and sensors that can map underground structures or track tiny brain signals.",
+      "Secure light networks: Sending single photons of light through fiber-optic cables makes eavesdropping physically impossible to hide.",
+    ],
+    links: [
+      { label: "Read Quantum Physics News", href: "./news/", primary: true },
+      { label: "Quanta Magazine: Quantum Physics", href: "https://www.quantamagazine.org/tag/quantum-physics/", external: true },
+      { label: "Phys.org Quantum News", href: "https://phys.org/physics-news/quantum-physics/", external: true },
+    ],
+  },
+  "quantum-ai": {
+    kicker: "03 / QUANTUM + AI CONVERGENCE",
+    title: "Quantum & AI Working Together",
+    image: "./images/quantum-ai.jpg",
+    imageAlt: "Illustration of a glowing AI neural network merging with a quantum sphere",
+    summary:
+      "Artificial intelligence and quantum computing are becoming powerful partners. Each helps solve the hardest problems holding the other back.",
+    points: [
+      "AI makes quantum machines smarter: Machine learning watches quantum chips in real time, spotting and correcting errors faster than human-written rules.",
+      "Quantum could speed up AI: Quantum computers can explore huge mathematical spaces quickly, which may help train future AI models with less energy.",
+      "Faster scientific discovery: Together, AI and quantum simulation can test millions of new molecules for clean energy and healthcare.",
+    ],
+    links: [
+      { label: "Read Quantum & AI News", href: "./news/", primary: true },
+      { label: "See Upcoming Quantum-AI Events", href: "./events/" },
+      { label: "arXiv Quantum & AI Papers", href: "https://arxiv.org/list/quant-ph/recent", external: true },
+    ],
+  },
+};
+
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (ch) => ({
     "&": "&amp;",
@@ -105,4 +162,77 @@ async function loadHomePreviews() {
   }
 }
 
-document.addEventListener("DOMContentLoaded", loadHomePreviews);
+function setupAreaModals() {
+  const modal = document.querySelector("#area-modal");
+  if (!modal) return;
+
+  const imgEl = document.querySelector("#area-modal-img");
+  const kickerEl = document.querySelector("#area-modal-kicker");
+  const titleEl = document.querySelector("#area-modal-title");
+  const summaryEl = document.querySelector("#area-modal-summary");
+  const pointsEl = document.querySelector("#area-modal-points");
+  const linksEl = document.querySelector("#area-modal-links");
+  const closeBtn = modal.querySelector(".area-modal-close");
+  const cards = [...document.querySelectorAll(".neon-card[data-area]")];
+  let lastTrigger = null;
+
+  function openModal(areaKey, triggerEl) {
+    const info = AREA_DETAILS[areaKey];
+    if (!info) return;
+    lastTrigger = triggerEl || null;
+
+    imgEl.src = info.image;
+    imgEl.alt = info.imageAlt;
+    kickerEl.textContent = info.kicker;
+    titleEl.textContent = info.title;
+    summaryEl.textContent = info.summary;
+    pointsEl.innerHTML = info.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join("");
+    linksEl.innerHTML = info.links
+      .map((lnk) => {
+        const attrs = lnk.external
+          ? ` target="_blank" rel="noopener noreferrer"`
+          : "";
+        const cls = lnk.primary ? "area-modal-link is-primary" : "area-modal-link";
+        return `<a class="${cls}" href="${escapeHtml(lnk.href)}"${attrs}>${escapeHtml(lnk.label)} <span aria-hidden="true">→</span></a>`;
+      })
+      .join("");
+
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.style.overflow = "";
+    if (lastTrigger && typeof lastTrigger.focus === "function") {
+      lastTrigger.focus();
+    }
+  }
+
+  cards.forEach((card) => {
+    card.addEventListener("click", () => openModal(card.dataset.area, card));
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openModal(card.dataset.area, card);
+      }
+    });
+  });
+
+  modal.querySelectorAll("[data-close-modal]").forEach((el) => {
+    el.addEventListener("click", closeModal);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) {
+      closeModal();
+    }
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  loadHomePreviews();
+  setupAreaModals();
+});

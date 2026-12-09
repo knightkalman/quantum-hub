@@ -146,7 +146,7 @@
           </div>
 
           <div class="trifecta-grid">
-            <article class="neon-card">
+            <article class="neon-card is-interactive" data-area="computing" role="button" tabindex="0" aria-haspopup="dialog">
               <span class="card-index">01 / COMPUTING</span>
               <h3>More Reliable Quantum Computers</h3>
               <p>Engineers are building new kinds of chips — using super-cold circuits, trapped atoms, and laser light — that make fewer mistakes and tackle harder problems.</p>
@@ -155,9 +155,10 @@
                 <span class="card-tag">Quantum Chips</span>
                 <span class="card-tag">New Hardware</span>
               </div>
+              <span class="card-explore">Tap to explore with visuals &amp; links <span aria-hidden="true">→</span></span>
             </article>
 
-            <article class="neon-card">
+            <article class="neon-card is-interactive" data-area="physics" role="button" tabindex="0" aria-haspopup="dialog">
               <span class="card-index">02 / PHYSICS</span>
               <h3>How the Tiny World Works</h3>
               <p>Exploring how particles stay linked across distance, how light carries information, and how ultra-sensitive sensors can measure the world around us.</p>
@@ -166,9 +167,10 @@
                 <span class="card-tag">Quantum Light</span>
                 <span class="card-tag">Sensors</span>
               </div>
+              <span class="card-explore">Tap to explore with visuals &amp; links <span aria-hidden="true">→</span></span>
             </article>
 
-            <article class="neon-card">
+            <article class="neon-card is-interactive" data-area="quantum-ai" role="button" tabindex="0" aria-haspopup="dialog">
               <span class="card-index">03 / QUANTUM + AI</span>
               <h3>Quantum &amp; AI Working Together</h3>
               <p>AI helps keep quantum hardware running smoothly, while quantum computers promise to unlock faster learning, smarter search, and new discoveries.</p>
@@ -177,6 +179,7 @@
                 <span class="card-tag">Smart Software</span>
                 <span class="card-tag">Hybrid Tech</span>
               </div>
+              <span class="card-explore">Tap to explore with visuals &amp; links <span aria-hidden="true">→</span></span>
             </article>
           </div>
         </div>
@@ -282,5 +285,25 @@
         Quantum Hub gathers public science headlines and official conference announcements. Every story and event links directly to its original publisher or organizer.
       </p>
     </footer>
+
+    <div class="area-modal" id="area-modal" role="dialog" aria-modal="true" aria-labelledby="area-modal-title" hidden>
+      <div class="area-modal-backdrop" data-close-modal></div>
+      <div class="area-modal-dialog" role="document">
+        <button class="area-modal-close" type="button" aria-label="Close pop-up" data-close-modal>×</button>
+        <div class="area-modal-media">
+          <img id="area-modal-img" src="" alt="" loading="lazy">
+        </div>
+        <div class="area-modal-body">
+          <span class="card-index" id="area-modal-kicker"></span>
+          <h2 class="area-modal-title" id="area-modal-title"></h2>
+          <p class="area-modal-summary" id="area-modal-summary"></p>
+          <ul class="area-modal-points" id="area-modal-points"></ul>
+          <div class="area-modal-links-wrap">
+            <span class="area-modal-links-label">Explore further</span>
+            <div class="area-modal-links" id="area-modal-links"></div>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
