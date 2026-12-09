@@ -1,0 +1,29 @@
+@import url("../news/news.css");
+
+.events-filter-bar {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.event-summary {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0.55rem 0 0;
+  line-height: 1.5;
+}
+
+.location-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.16);
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  color: #e9d5ff;
+}
+
+.location-badge[data-loc="vienna"] {
+  background: rgba(0, 240, 255, 0.15);
+  border-color: rgba(0, 240, 255, 0.45);
+  color: var(--neon-cyan);
+}

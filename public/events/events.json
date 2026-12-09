@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "publication_status": "metadata_roundup",
+  "generated_at": "2026-12-09T06:53:09Z",
+  "last_successful_collection": "2026-12-09T06:53:05Z",
+  "collection_status": "success",
+  "sources_succeeded": 4,
+  "sources_total": 4,
+  "source_results": [
+    {
+      "source_id": "quantum_curated_conferences",
+      "status": "success",
+      "fetched": 15,
+      "new": 15
+    },
+    {
+      "source_id": "the_quantum_insider_events",
+      "status": "success",
+      "fetched": 0,
+      "new": 0
+    },
+    {
+      "source_id": "quantum_computing_report_events",
+      "status": "success",
+      "fetched": 0,
+      "new": 0
+    },
+    {
+      "source_id": "openalex_quantum_conferences",
+      "status": "success",
+      "fetched": 0,
+      "new": 0
+    }
+  ],
+  "items": [
+    {
+      "item_id": "24102b8342935720b1a6d736f0f5b98d2b231248534c59f490455e7acc62be11",
+      "title": "Global Summit on Quantum Computing — Quantum Meet-2027 (Osaka, Japan)",
+      "publisher": "The Science Quest",
+      "author": null,
+      "source_url": "https://thesciencequest.org/",
+      "publication_date": "2027-10-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Oct 28–30, 2027 · Osaka, Japan",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "needs_review",
+        "summit"
+      ],
+      "summary": "International summit in Osaka focused on scalable quantum hardware roadmaps, logical qubit benchmarking, and industrial quantum-AI applications.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5849a4065152ddfc98b1e718c33ebf57830ee00c559805b887b44c1f7ab58883",
+      "title": "IEEE Quantum Week 2027 — QCE27 (North Carolina, USA)",
+      "publisher": "IEEE Computer Society",
+      "author": null,
+      "source_url": "https://qce.quantum.ieee.org/",
+      "publication_date": "2027-10-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Oct 10–15, 2027 · Raleigh, NC, USA",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "event",
+        "needs_review"
+      ],
+      "summary": "IEEE's flagship multidisciplinary conference bridging quantum hardware, distributed quantum systems, generative AI convergence, and quantum software engineering.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "952ddbe27de54a825d04e51b80cbc9c6aa1f15a6568a7beb574477e09f949b94",
+      "title": "EQAI — European Summer School on Quantum AI (Europe)",
+      "publisher": "European Quantum AI Network",
+      "author": null,
+      "source_url": "https://eqai.eu/",
+      "publication_date": "2027-09-06",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sep 2027 · Europe",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": "Intensive European training school and symposium dedicated to quantum machine learning, variational quantum algorithms, and AI-quantum hybrid pipelines.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ee03d848a0e089c4c813ff87c148f36ccc2909b845b03d4c3e30d856a57e0dc5",
+      "title": "TQC 2027 — Theory of Quantum Computation, Communication and Cryptography (France)",
+      "publisher": "TQC Steering Committee",
+      "author": null,
+      "source_url": "https://tqc-conference.org/",
+      "publication_date": "2027-08-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Aug 28 – Sep 3, 2027 · Grenoble, France",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": "Leading European theoretical conference covering quantum algorithms, complexity, quantum error correction, and cryptographic foundations.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2332950647d33fe4213e4f6323c474ba6f1701e6669313de17b659c6eec883ad",
+      "title": "AQIS 2027 — Asian Quantum Information Science Conference (Japan)",
+      "publisher": "AQIS Steering Committee",
+      "author": null,
+      "source_url": "https://aqis-conf.org/",
+      "publication_date": "2027-08-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Aug 2027 · Tsukuba, Japan",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "conference",
+        "needs_review"
+      ],
+      "summary": "Asia's leading academic conference on quantum computation, quantum communication, entanglement theory, and quantum algorithms.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e48832cdee70267ca4a6ff74ef6fb6d756caa4a4f161b16ff48731bcfaeb405d",
+      "title": "QCrypt 2027 — 17th International Conference on Quantum Cryptography (Vienna)",
+      "publisher": "QCrypt Steering Committee & VCQ Vienna",
+      "author": null,
+      "source_url": "https://qcrypt.net/",
+      "publication_date": "2027-08-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Aug 23–27, 2027 · Vienna, Austria",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "conference",
+        "europe",
+        "needs_review",
+        "vienna"
+      ],
+      "summary": "The premier annual conference on quantum cryptography, quantum key distribution, device-independent protocols, and post-quantum security hosted in Vienna.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3e704fc2e3e47eba77fcbbbffe638b4082bba0dcfd851cc4b7ce8ca40f69ba5b",
+      "title": "2nd World Quantum Computing & Engineering Summit — WQCES-2027 (Vienna)",
+      "publisher": "WQCES Organizing Committee",
+      "author": null,
+      "source_url": "https://conferenceineurope.org/",
+      "publication_date": "2027-06-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Jun 10–12, 2027 · Vienna, Austria",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "summit",
+        "vienna"
+      ],
+      "summary": "International summit in Vienna covering quantum hardware engineering, qLDPC fault-tolerant architectures, and enterprise quantum-AI pipelines.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0cab04fff9115d4b276e87b6b6c3014450c94f73fa2b2633d86b929bfb7561b5",
+      "title": "APS Global Physics Summit 2027 — Quantum Information & Matter (Atlanta, USA)",
+      "publisher": "American Physical Society",
+      "author": null,
+      "source_url": "https://summit.aps.org/",
+      "publication_date": "2027-04-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Apr 11–16, 2027 · Atlanta, GA, USA",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "summit",
+        "us"
+      ],
+      "summary": "The largest global physics gathering, featuring dedicated divisions on quantum information, superconducting and neutral-atom qubits, and quantum foundations.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "70e78873064d50f07862dd0adebaee59e8343af6aa311e6fee1b3d794bea354c",
+      "title": "Machine Learning & Quantum Physics Workshop — MLQP 2027 (Austria)",
+      "publisher": "TU Wien & Austrian Quantum Ecosystem",
+      "author": null,
+      "source_url": "https://www.tuwien.at/",
+      "publication_date": "2027-03-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mar 21–27, 2027 · Obergurgl / TU Wien, Austria",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "vienna",
+        "workshop"
+      ],
+      "summary": "Austrian scientific workshop uniting ML researchers and quantum physicists on neural quantum states, AI-assisted QEC decoding, and optimal quantum control.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1a9feb710dab299b11bf4ebe31ed965564163343042faf7ef1bd071e6392be25",
+      "title": "QAIO 2027 — Quantum Artificial Intelligence & Optimization (Europe / Malta)",
+      "publisher": "QAIO / ICAART",
+      "author": null,
+      "source_url": "https://qaio.org/",
+      "publication_date": "2027-02-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Feb 23–26, 2027 · Valletta, Malta",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": "International forum bridging classical AI architectures and quantum computing for hybrid optimization, variational circuits, and quantum-enhanced learning.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "beadc2c301d3d7e21302c7d06d20b3ce12047e70e6949e34abfdebfb912182a7",
+      "title": "QIP 2027 — 30th Annual Conference on Quantum Information Processing (Singapore)",
+      "publisher": "QIP Steering Committee",
+      "author": null,
+      "source_url": "https://qipconference.org/",
+      "publication_date": "2027-02-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Feb 20–26, 2027 · Singapore",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "conference",
+        "needs_review"
+      ],
+      "summary": "The flagship international theoretical conference on quantum information processing, quantum complexity, error correction, and quantum algorithms.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6b9dee9f53ccfa84230ac019468aa27b8b5e75cf6f7de80551828a65d48d7d5f",
+      "title": "Aspen Winter Conference: Emergent Quantum Matter Across Scales (Colorado, USA)",
+      "publisher": "Aspen Center for Physics",
+      "author": null,
+      "source_url": "https://aspenphys.org/",
+      "publication_date": "2027-02-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Feb 7–12, 2027 · Aspen, CO, USA",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": "Winter physics conference examining many-body quantum mechanics, topological matter, and AI-driven simulation of quantum Hamiltonians.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0a0721a4b6b76e9d29410140ae7a6a605b53aa81e168350ccd0401aec3e82ed8",
+      "title": "SPIE Quantum West 2027 (San Francisco, USA)",
+      "publisher": "SPIE",
+      "author": null,
+      "source_url": "https://spie.org/",
+      "publication_date": "2027-01-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Jan 25–30, 2027 · San Francisco, CA, USA",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": "Premier photonics and quantum hardware forum covering integrated quantum optics, cryogenic interconnects, and photonic QPU architectures.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7b05b6b69ca72e0c94b537a1cd75862f48eb4398a2a38f2b4dcbbb5c33fe0735",
+      "title": "QML 2027 — 2nd Workshop on Quantum Machine Learning (Asia-Pacific)",
+      "publisher": "ICOIN / QML Consortium",
+      "author": null,
+      "source_url": "https://icoin.org/",
+      "publication_date": "2027-01-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Jan 13–15, 2027 · Asia-Pacific",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": "Focused workshop on quantum machine learning theory, quantum federated learning, reinforcement learning, and quantum-secured 6G AI systems.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2b630097a27cc69596881e17d4d88f3985c6daac3fbcde7c5a6294e0503cca8b",
+      "title": "Q2B 2026 Chicago & Chicago Quantum Summit",
+      "publisher": "QC Ware & Chicago Quantum Exchange",
+      "author": null,
+      "source_url": "https://chicagoquantum.org/",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Dec 8–10, 2026 · Chicago, IL, USA",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "summit",
+        "us"
+      ],
+      "summary": "Joint industry and academic summit uniting enterprise quantum computing, fault-tolerant roadmaps, and hybrid quantum-AI deployments in Chicago.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    }
+  ]
+}

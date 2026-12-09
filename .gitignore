@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.quantum-news-state/
+.quantum-events-state/
+news/permitted-content.json
+events/permitted-content.json

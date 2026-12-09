@@ -1,0 +1,211 @@
+{
+  "registry_version": 1,
+  "sources": [
+    {
+      "source_id": "nature_physics",
+      "name": "Nature Physics",
+      "publisher": "Springer Nature",
+      "feed_url": "https://www.nature.com/nphys.rss",
+      "source_type": "rss",
+      "format": "rss1",
+      "allowed_domains": [
+        "nature.com"
+      ],
+      "filter_terms": [
+        "quantum",
+        "qubit",
+        "entanglement",
+        "superconducting",
+        "photonic",
+        "topological",
+        "many-body",
+        "spin",
+        "decoherence"
+      ],
+      "topic_coverage": [
+        "quantum physics",
+        "quantum mechanics",
+        "condensed matter"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the publisher-provided public RSS feed and retain article metadata only.",
+      "terms_notes": "Preserve Springer Nature attribution and link directly to primary publisher URLs.",
+      "terms_url": "https://www.nature.com/info/terms-and-conditions",
+      "trust_tier": "primary_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "npj_quantum_info",
+      "name": "npj Quantum Information",
+      "publisher": "Springer Nature",
+      "feed_url": "https://www.nature.com/npjqi.rss",
+      "source_type": "rss",
+      "format": "rss1",
+      "allowed_domains": [
+        "nature.com"
+      ],
+      "topic_coverage": [
+        "quantum computing",
+        "quantum error correction",
+        "quantum information",
+        "quantum ai"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the publisher-provided public RSS feed and retain article metadata only.",
+      "terms_notes": "Preserve Springer Nature attribution and link directly to primary publisher URLs.",
+      "terms_url": "https://www.nature.com/info/terms-and-conditions",
+      "trust_tier": "primary_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "phys_org_quantum",
+      "name": "Phys.org Quantum Physics",
+      "publisher": "Science X Network",
+      "feed_url": "https://phys.org/rss-feed/physics-news/quantum-physics/",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "phys.org"
+      ],
+      "topic_coverage": [
+        "quantum physics",
+        "quantum mechanics",
+        "quantum computing"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the public RSS feed and retain article metadata and canonical links only.",
+      "terms_notes": "Metadata-only indexing linking directly to Phys.org.",
+      "terms_url": "https://phys.org/help/terms/",
+      "trust_tier": "science_news_wire",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "quanta_magazine",
+      "name": "Quanta Magazine",
+      "publisher": "Simons Foundation",
+      "feed_url": "https://www.quantamagazine.org/feed/",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "quantamagazine.org"
+      ],
+      "filter_terms": [
+        "quantum",
+        "qubit",
+        "entanglement",
+        "superposition",
+        "wavefunction",
+        "schrödinger",
+        "hilbert"
+      ],
+      "topic_coverage": [
+        "quantum mechanics",
+        "quantum computing",
+        "quantum physics"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the public RSS feed and retain matching quantum article metadata only.",
+      "terms_notes": "Metadata-only indexing linking directly to Quanta Magazine.",
+      "terms_url": "https://www.quantamagazine.org/terms-of-use/",
+      "trust_tier": "primary_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "arxiv_quant_ph",
+      "name": "arXiv Quantum Physics (quant-ph)",
+      "publisher": "Cornell University arXiv",
+      "feed_url": "https://rss.arxiv.org/rss/quant-ph",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "arxiv.org"
+      ],
+      "topic_coverage": [
+        "quantum computing",
+        "quantum mechanics",
+        "quantum physics",
+        "quantum ai"
+      ],
+      "update_cadence": "daily preprint digest",
+      "permitted_collection_method": "Fetch the public arXiv quant-ph RSS feed for preprint metadata only.",
+      "terms_notes": "Respect arXiv API/RSS terms of use and link directly to abstract pages.",
+      "terms_url": "https://info.arxiv.org/help/api/tou.html",
+      "trust_tier": "primary_preprint_archive",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "arxiv_quantum_ai",
+      "name": "arXiv Quantum & AI Convergence",
+      "publisher": "Cornell University arXiv",
+      "feed_url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+(all:%22machine+learning%22+OR+all:%22artificial+intelligence%22+OR+all:%22neural+network%22)&sortBy=submittedDate&sortOrder=descending&max_results=30",
+      "source_type": "rss",
+      "format": "atom",
+      "allowed_domains": [
+        "arxiv.org"
+      ],
+      "topic_coverage": [
+        "quantum ai",
+        "quantum machine learning",
+        "neural quantum states"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Query public arXiv Atom API for Quantum + AI preprint metadata only.",
+      "terms_notes": "Respect arXiv API terms of use and rate limits.",
+      "terms_url": "https://info.arxiv.org/help/api/tou.html",
+      "trust_tier": "primary_preprint_archive",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "the_quantum_insider",
+      "name": "The Quantum Insider",
+      "publisher": "Resonance",
+      "feed_url": "https://thequantuminsider.com/feed/",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "thequantuminsider.com"
+      ],
+      "topic_coverage": [
+        "quantum computing",
+        "quantum ai",
+        "quantum industry"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the public RSS feed and retain article metadata only.",
+      "terms_notes": "Metadata-only indexing linking directly to The Quantum Insider.",
+      "terms_url": "https://thequantuminsider.com/terms-and-conditions/",
+      "trust_tier": "specialist_trade_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "quantum_computing_report",
+      "name": "Quantum Computing Report",
+      "publisher": "Quantum Computing Report",
+      "feed_url": "https://quantumcomputingreport.com/feed/",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "quantumcomputingreport.com"
+      ],
+      "topic_coverage": [
+        "quantum computing",
+        "quantum hardware",
+        "quantum software"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the public RSS feed and retain article metadata only.",
+      "terms_notes": "Metadata-only indexing linking directly to Quantum Computing Report.",
+      "terms_url": "https://quantumcomputingreport.com/",
+      "trust_tier": "specialist_trade_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    }
+  ]
+}

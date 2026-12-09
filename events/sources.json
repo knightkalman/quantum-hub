@@ -1,0 +1,284 @@
+{
+  "registry_version": 1,
+  "sources": [
+    {
+      "source_id": "quantum_curated_conferences",
+      "name": "Quantum Hub Curated Global Conferences",
+      "publisher": "Quantum Hub Registry",
+      "feed_url": "https://knightkalman.github.io/quantum-hub/",
+      "source_type": "community_directory",
+      "format": "json",
+      "allowed_domains": [
+        "qcrypt.net",
+        "2027.qcrypt.net",
+        "tuwien.at",
+        "quantum.at",
+        "vcq.quantum.at",
+        "conferenceineurope.org",
+        "tqc-conference.org",
+        "qaio.org",
+        "eqai.eu",
+        "qcware.com",
+        "q2b.qcware.com",
+        "chicagoquantum.org",
+        "aps.org",
+        "summit.aps.org",
+        "ieee.org",
+        "qce.quantum.ieee.org",
+        "spie.org",
+        "aspenphys.org",
+        "qipconference.org",
+        "aqis-conf.org",
+        "thesciencequest.org",
+        "icoin.org"
+      ],
+      "seed_events": [
+        {
+          "id": "q2b-chicago-summit-2026",
+          "title": "Q2B 2026 Chicago & Chicago Quantum Summit",
+          "url": "https://chicagoquantum.org/",
+          "date": "2026-12-08",
+          "date_raw": "Dec 8–10, 2026 · Chicago, IL, USA",
+          "publisher": "QC Ware & Chicago Quantum Exchange",
+          "summary": "Joint industry and academic summit uniting enterprise quantum computing, fault-tolerant roadmaps, and hybrid quantum-AI deployments in Chicago."
+        },
+        {
+          "id": "qml-2027-asia-pacific",
+          "title": "QML 2027 — 2nd Workshop on Quantum Machine Learning (Asia-Pacific)",
+          "url": "https://icoin.org/",
+          "date": "2027-01-13",
+          "date_raw": "Jan 13–15, 2027 · Asia-Pacific",
+          "publisher": "ICOIN / QML Consortium",
+          "summary": "Focused workshop on quantum machine learning theory, quantum federated learning, reinforcement learning, and quantum-secured 6G AI systems."
+        },
+        {
+          "id": "spie-quantum-west-2027",
+          "title": "SPIE Quantum West 2027 (San Francisco, USA)",
+          "url": "https://spie.org/",
+          "date": "2027-01-25",
+          "date_raw": "Jan 25–30, 2027 · San Francisco, CA, USA",
+          "publisher": "SPIE",
+          "summary": "Premier photonics and quantum hardware forum covering integrated quantum optics, cryogenic interconnects, and photonic QPU architectures."
+        },
+        {
+          "id": "aspen-emergent-quantum-matter-2027",
+          "title": "Aspen Winter Conference: Emergent Quantum Matter Across Scales (Colorado, USA)",
+          "url": "https://aspenphys.org/",
+          "date": "2027-02-07",
+          "date_raw": "Feb 7–12, 2027 · Aspen, CO, USA",
+          "publisher": "Aspen Center for Physics",
+          "summary": "Winter physics conference examining many-body quantum mechanics, topological matter, and AI-driven simulation of quantum Hamiltonians."
+        },
+        {
+          "id": "qip-2027-singapore",
+          "title": "QIP 2027 — 30th Annual Conference on Quantum Information Processing (Singapore)",
+          "url": "https://qipconference.org/",
+          "date": "2027-02-20",
+          "date_raw": "Feb 20–26, 2027 · Singapore",
+          "publisher": "QIP Steering Committee",
+          "summary": "The flagship international theoretical conference on quantum information processing, quantum complexity, error correction, and quantum algorithms."
+        },
+        {
+          "id": "qaio-2027-malta",
+          "title": "QAIO 2027 — Quantum Artificial Intelligence & Optimization (Europe / Malta)",
+          "url": "https://qaio.org/",
+          "date": "2027-02-23",
+          "date_raw": "Feb 23–26, 2027 · Valletta, Malta",
+          "publisher": "QAIO / ICAART",
+          "summary": "International forum bridging classical AI architectures and quantum computing for hybrid optimization, variational circuits, and quantum-enhanced learning."
+        },
+        {
+          "id": "mlqp-2027-austria",
+          "title": "Machine Learning & Quantum Physics Workshop — MLQP 2027 (Austria)",
+          "url": "https://www.tuwien.at/",
+          "date": "2027-03-21",
+          "date_raw": "Mar 21–27, 2027 · Obergurgl / TU Wien, Austria",
+          "publisher": "TU Wien & Austrian Quantum Ecosystem",
+          "summary": "Austrian scientific workshop uniting ML researchers and quantum physicists on neural quantum states, AI-assisted QEC decoding, and optimal quantum control."
+        },
+        {
+          "id": "aps-global-physics-summit-2027",
+          "title": "APS Global Physics Summit 2027 — Quantum Information & Matter (Atlanta, USA)",
+          "url": "https://summit.aps.org/",
+          "date": "2027-04-11",
+          "date_raw": "Apr 11–16, 2027 · Atlanta, GA, USA",
+          "publisher": "American Physical Society",
+          "summary": "The largest global physics gathering, featuring dedicated divisions on quantum information, superconducting and neutral-atom qubits, and quantum foundations."
+        },
+        {
+          "id": "wqces-2027-vienna",
+          "title": "2nd World Quantum Computing & Engineering Summit — WQCES-2027 (Vienna)",
+          "url": "https://conferenceineurope.org/",
+          "date": "2027-06-10",
+          "date_raw": "Jun 10–12, 2027 · Vienna, Austria",
+          "publisher": "WQCES Organizing Committee",
+          "summary": "International summit in Vienna covering quantum hardware engineering, qLDPC fault-tolerant architectures, and enterprise quantum-AI pipelines."
+        },
+        {
+          "id": "qcrypt-2027-vienna",
+          "title": "QCrypt 2027 — 17th International Conference on Quantum Cryptography (Vienna)",
+          "url": "https://qcrypt.net/",
+          "date": "2027-08-23",
+          "date_raw": "Aug 23–27, 2027 · Vienna, Austria",
+          "publisher": "QCrypt Steering Committee & VCQ Vienna",
+          "summary": "The premier annual conference on quantum cryptography, quantum key distribution, device-independent protocols, and post-quantum security hosted in Vienna."
+        },
+        {
+          "id": "aqis-2027-tsukuba",
+          "title": "AQIS 2027 — Asian Quantum Information Science Conference (Japan)",
+          "url": "https://aqis-conf.org/",
+          "date": "2027-08-25",
+          "date_raw": "Aug 2027 · Tsukuba, Japan",
+          "publisher": "AQIS Steering Committee",
+          "summary": "Asia's leading academic conference on quantum computation, quantum communication, entanglement theory, and quantum algorithms."
+        },
+        {
+          "id": "tqc-2027-grenoble",
+          "title": "TQC 2027 — Theory of Quantum Computation, Communication and Cryptography (France)",
+          "url": "https://tqc-conference.org/",
+          "date": "2027-08-28",
+          "date_raw": "Aug 28 – Sep 3, 2027 · Grenoble, France",
+          "publisher": "TQC Steering Committee",
+          "summary": "Leading European theoretical conference covering quantum algorithms, complexity, quantum error correction, and cryptographic foundations."
+        },
+        {
+          "id": "eqai-2027-europe",
+          "title": "EQAI — European Summer School on Quantum AI (Europe)",
+          "url": "https://eqai.eu/",
+          "date": "2027-09-06",
+          "date_raw": "Sep 2027 · Europe",
+          "publisher": "European Quantum AI Network",
+          "summary": "Intensive European training school and symposium dedicated to quantum machine learning, variational quantum algorithms, and AI-quantum hybrid pipelines."
+        },
+        {
+          "id": "ieee-quantum-week-2027",
+          "title": "IEEE Quantum Week 2027 — QCE27 (North Carolina, USA)",
+          "url": "https://qce.quantum.ieee.org/",
+          "date": "2027-10-10",
+          "date_raw": "Oct 10–15, 2027 · Raleigh, NC, USA",
+          "publisher": "IEEE Computer Society",
+          "summary": "IEEE's flagship multidisciplinary conference bridging quantum hardware, distributed quantum systems, generative AI convergence, and quantum software engineering."
+        },
+        {
+          "id": "quantum-meet-2027-osaka",
+          "title": "Global Summit on Quantum Computing — Quantum Meet-2027 (Osaka, Japan)",
+          "url": "https://thesciencequest.org/",
+          "date": "2027-10-28",
+          "date_raw": "Oct 28–30, 2027 · Osaka, Japan",
+          "publisher": "The Science Quest",
+          "summary": "International summit in Osaka focused on scalable quantum hardware roadmaps, logical qubit benchmarking, and industrial quantum-AI applications."
+        }
+      ],
+      "topic_coverage": [
+        "quantum computing conferences",
+        "quantum physics symposia",
+        "quantum ai workshops"
+      ],
+      "update_cadence": "curated & updated continuously",
+      "permitted_collection_method": "Curated registry of official primary conference websites and community submissions.",
+      "terms_notes": "Links directly to official conference organizers and academic institutions.",
+      "terms_url": "https://knightkalman.github.io/quantum-hub/",
+      "trust_tier": "curated_primary_directory",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "the_quantum_insider_events",
+      "name": "The Quantum Insider Conferences & Summits",
+      "publisher": "Resonance",
+      "feed_url": "https://thequantuminsider.com/feed/",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "thequantuminsider.com"
+      ],
+      "filter_terms": [
+        "conference",
+        "summit",
+        "symposium",
+        "workshop",
+        "congress",
+        "forum",
+        "q2b",
+        "ieee quantum",
+        "aps"
+      ],
+      "topic_coverage": [
+        "quantum industry summits",
+        "quantum conferences",
+        "quantum ai events"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the public RSS feed and retain matching conference/event metadata only.",
+      "terms_notes": "Metadata-only indexing linking directly to The Quantum Insider.",
+      "terms_url": "https://thequantuminsider.com/terms-and-conditions/",
+      "trust_tier": "specialist_trade_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "quantum_computing_report_events",
+      "name": "Quantum Computing Report Events & Symposia",
+      "publisher": "Quantum Computing Report",
+      "feed_url": "https://quantumcomputingreport.com/feed/",
+      "source_type": "rss",
+      "format": "rss2",
+      "allowed_domains": [
+        "quantumcomputingreport.com"
+      ],
+      "filter_terms": [
+        "conference",
+        "summit",
+        "symposium",
+        "workshop",
+        "congress",
+        "forum",
+        "q2b",
+        "ieee"
+      ],
+      "topic_coverage": [
+        "quantum computing events",
+        "quantum industry summits"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Fetch the public RSS feed and retain matching conference/event metadata only.",
+      "terms_notes": "Metadata-only indexing linking directly to Quantum Computing Report.",
+      "terms_url": "https://quantumcomputingreport.com/",
+      "trust_tier": "specialist_trade_publisher",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    },
+    {
+      "source_id": "openalex_quantum_conferences",
+      "name": "OpenAlex Quantum & AI Conference Proceedings",
+      "publisher": "OpenAlex",
+      "feed_url": "https://api.openalex.org/works",
+      "source_type": "openalex",
+      "format": "json",
+      "allowed_domains": [
+        "openalex.org",
+        "doi.org",
+        "ieee.org",
+        "aps.org",
+        "springer.com",
+        "nature.com",
+        "arxiv.org"
+      ],
+      "query": "quantum computing conference symposium workshop quantum AI",
+      "date_window_days": 365,
+      "max_results": 25,
+      "topic_coverage": [
+        "quantum computing proceedings",
+        "quantum physics symposia",
+        "quantum ai workshops"
+      ],
+      "update_cadence": "continuous; checked daily",
+      "permitted_collection_method": "Query the public OpenAlex API for bibliographic conference metadata only.",
+      "terms_notes": "OpenAlex CC0 bibliographic metadata.",
+      "terms_url": "https://docs.openalex.org/",
+      "trust_tier": "primary_bibliographic_index",
+      "enabled": true,
+      "last_checked_date": "2026-12-09"
+    }
+  ]
+}
