@@ -232,7 +232,13 @@ function setupAreaModals() {
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+function initHomePage() {
   loadHomePreviews();
   setupAreaModals();
-});
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initHomePage);
+} else {
+  initHomePage();
+}

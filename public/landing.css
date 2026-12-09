@@ -246,6 +246,7 @@
   height: 2px;
   background: linear-gradient(90deg, transparent, var(--neon-cyan), var(--neon-violet), transparent);
   opacity: 0.55;
+  pointer-events: none;
 }
 
 .neon-card:hover {
