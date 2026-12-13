@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-12T20:45:49Z",
-  "last_successful_collection": "2026-12-12T20:45:47Z",
+  "generated_at": "2026-12-13T19:57:42Z",
+  "last_successful_collection": "2026-12-13T19:57:40Z",
   "collection_status": "success",
   "sources_succeeded": 8,
   "sources_total": 8,
@@ -57,6 +57,188 @@
     }
   ],
   "items": [
+    {
+      "item_id": "fe95fbf8c5c1d5aee814fe1057978573c309c40c337ee69faae9486879dae33d",
+      "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 04:26:22 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f762789722723650dfbce92532c253069ea9ca7c99d8b82206fbfe6285d9fa51",
+      "title": "Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 04:26:13 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "eafaf16ec3138f34c492c59a89309b5da6701f95014b53073903de7e140d30dc",
+      "title": "Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte Carlo in Finance",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 01:57:24 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c552bca615200952832f62dcc111c9d1081e73461c041bd4d9eb367655c04382",
+      "title": "Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 02:44:24 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "60e7c1971837b9906c341711e2a66468a8966c80fe5610e48ad6382585e8be5d",
+      "title": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 03:26:31 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5983ce66b79a631ae470841f15c812da024f7facace6b2122bba87ddf6c295a9",
+      "title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 00:48:21 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5343fe56ed2edb8132e9db6a5d75516cdcb1d413a5e0dd085051215f5298a513",
+      "title": "Classiq and ParityQC Cut Quantum Fourier Transform Circuit Depth by 62% in Connectivity-Aware Compilation Benchmark",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/classiq-and-parityqc-cut-quantum-fourier-transform-circuit-depth-by-62-in-connectivity-aware-compilation-benchmark",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 02:13:32 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4c32fe7bb7736acda167f3e8912004b61cbfedfce388fe574079140fada02a89",
+      "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 03:01:03 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "error_correction",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "35fbfb1d55541d0c50c662f2341e6d6c56cb496394b306dfb30ad4ee580ee03c",
+      "title": "Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 00:39:53 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0847bdcae7232ae4dd13bd5a870dec35ca4f2a6c5c62ead06ac7bc57f84a9d02",
+      "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 13 Dec 2026 01:36:46 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "logical_qubits",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
     {
       "item_id": "b711048f319491197c8e701dcaa1af87f9374afcdf33bac7d5f5a8fd7b57464c",
       "title": "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation",
