@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-13T20:24:55Z",
-  "last_successful_collection": "2026-12-13T20:24:52Z",
+  "generated_at": "2026-12-14T23:30:11Z",
+  "last_successful_collection": "2026-12-14T23:30:09Z",
   "collection_status": "success",
   "sources_succeeded": 4,
   "sources_total": 4,
@@ -16,8 +16,8 @@
     {
       "source_id": "the_quantum_insider_events",
       "status": "success",
-      "fetched": 0,
-      "new": 0
+      "fetched": 1,
+      "new": 1
     },
     {
       "source_id": "quantum_computing_report_events",
@@ -338,6 +338,25 @@
         "workshop"
       ],
       "summary": "Focused workshop on quantum machine learning theory, quantum federated learning, reinforcement learning, and quantum-secured 6G AI systems.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "89c3850f02fd7da4dba3abb97efdac09e9f08d36a160076749eeff9c817b546a",
+      "title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+      "publisher": "Resonance",
+      "author": "Matt Swayne",
+      "source_url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 14 Dec 2026 13:50:13 +0000",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
       "evidence_notes": null,
       "review_state": "candidate"
     },
