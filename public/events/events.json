@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-14T23:30:11Z",
-  "last_successful_collection": "2026-12-14T23:30:09Z",
+  "generated_at": "2026-12-16T01:35:08Z",
+  "last_successful_collection": "2026-12-16T01:35:05Z",
   "collection_status": "success",
   "sources_succeeded": 4,
   "sources_total": 4,
@@ -16,8 +16,8 @@
     {
       "source_id": "the_quantum_insider_events",
       "status": "success",
-      "fetched": 1,
-      "new": 1
+      "fetched": 0,
+      "new": 0
     },
     {
       "source_id": "quantum_computing_report_events",
