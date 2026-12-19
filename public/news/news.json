@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-18T11:21:47Z",
-  "last_successful_collection": "2026-12-18T11:21:45Z",
+  "generated_at": "2026-12-19T10:47:58Z",
+  "last_successful_collection": "2026-12-19T10:47:56Z",
   "collection_status": "success",
   "sources_succeeded": 8,
   "sources_total": 8,
@@ -11,19 +11,19 @@
       "source_id": "nature_physics",
       "status": "success",
       "fetched": 4,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "npj_quantum_info",
       "status": "success",
       "fetched": 8,
-      "new": 3
+      "new": 0
     },
     {
       "source_id": "phys_org_quantum",
       "status": "success",
       "fetched": 30,
-      "new": 5
+      "new": 3
     },
     {
       "source_id": "quanta_magazine",
@@ -34,29 +34,65 @@
     {
       "source_id": "arxiv_quant_ph",
       "status": "success",
-      "fetched": 218,
-      "new": 209
+      "fetched": 0,
+      "new": 0
     },
     {
       "source_id": "arxiv_quantum_ai",
       "status": "success",
       "fetched": 30,
-      "new": 15
+      "new": 0
     },
     {
       "source_id": "the_quantum_insider",
       "status": "success",
       "fetched": 10,
-      "new": 10
+      "new": 5
     },
     {
       "source_id": "quantum_computing_report",
       "status": "success",
       "fetched": 10,
-      "new": 6
+      "new": 10
     }
   ],
   "items": [
+    {
+      "item_id": "693e369574ded2969d4e2d976a9220c5330e263b081397d9685797a75611dd07",
+      "title": "Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control",
+      "publisher": "Quantum Computing Report",
+      "author": "Doug Finke",
+      "source_url": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 00:21:22 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "62ea0437bb2bbeb0dfd08f17b3d7e83bd145b7c36a9bc8bdcac48f98aaf0ab67",
+      "title": "PhiWorks Raises $2 Million Pre-Seed Round to Commercialize Rottnest Quantum Kernel",
+      "publisher": "Quantum Computing Report",
+      "author": "Doug Finke",
+      "source_url": "https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 01:36:43 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
     {
       "item_id": "ff1fa00859b143eda1f61e0bd897134e46be145ab5fe1ce40e83dda9b5e7dcf2",
       "title": "Methods in Theoretical Quantum Optics",
@@ -206,6 +242,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f5157c5e1885006e51f8aa5782524622815465c7af329474a5f99fe7c5b9a655",
+      "title": "Atom Computing Opens Toronto Research and Development Office for Quantum Photonics",
+      "publisher": "Quantum Computing Report",
+      "author": "Doug Finke",
+      "source_url": "https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 22:35:01 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "f4e6dd60d1b30d288267d058a8ffea701fe715e7f1f4a537ea8834e9be213900",
       "title": "SOuPE: a Stevens Operator Utility Package for Everyone",
       "publisher": "Cornell University arXiv",
@@ -237,6 +292,24 @@
         "logical_qubits",
         "needs_review",
         "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f28eec512bd7a302896e820d1c5ca7057a11858aabd58ee0456857189cd80229",
+      "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 14:38:59 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -311,6 +384,24 @@
         "needs_review",
         "quantum_mechanics",
         "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ec80c83abfd86acca463742a7380b63dfedbd96400672f4f5453aa59a02a8dc0",
+      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "publisher": "Science X Network",
+      "author": null,
+      "source_url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 18:00:01 EST",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1484,6 +1575,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a7e037cef6ee7d59e7c2e03d9b4676173eac668a0bb13dcf28466af801a022ab",
+      "title": "Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature",
+      "publisher": "Resonance",
+      "author": "Matt Swayne",
+      "source_url": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 12:41:26 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "a6ad7a9d5df95dcd5c14dc9f4551649d290e835d0784f43f19aeab42ac2a90e0",
       "title": "Charge-Conserving Full Eigenstate Thermalization Hypothesis",
       "publisher": "Cornell University arXiv",
@@ -1564,6 +1673,24 @@
       "publication_date": "2026-12-18",
       "publication_date_precision": "day",
       "publication_date_raw": "Fri, 18 Dec 2026 07:20:00 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a0377fcb15ec2a4c5d8f8e44500eebe1f3f60e7093172f365d001fd957cae472",
+      "title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 10:50:24 +0000",
       "category": "quantum_physics",
       "tags": [
         "needs_review",
@@ -1958,6 +2085,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "8396e45fdb9b33247aa9109e1496731b0d7b0b93415995fa741f26aa9d50045a",
+      "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 19:00:09 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "82c6030c54f5706db3f4430d84c9c71812ec3250e6bee7c340d54f2995cbf43b",
       "title": "Estimating the real part of thin-film Kerr susceptibility from cavity photon correlations",
       "publisher": "Cornell University arXiv",
@@ -2097,6 +2242,24 @@
       "tags": [
         "needs_review",
         "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7b71c64d6a2fc166c8c139aba2fcdbab30728654c35bc669cda949d4d023de5b",
+      "title": "Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend Attack Time to 21 Seconds",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 16:21:06 +0000",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -2415,6 +2578,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "5f89f5585f098a925e397a754517fbdb26f4d03ca16d3042dd13c80875c3cd26",
+      "title": "Zapata Quantum Launches Dynamic Q-Day Clock Modeling 2030 ECC and 2031 RSA-2048 Threat Horizons",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/zapata-quantum-launches-dynamic-q-day-clock-modeling-2030-ecc-and-2031-rsa-2048-threat-horizons",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 16:28:39 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "5e76e310e8f8f16951732f781eca31cc398aecd4ce1d7a6f026306acacd670c4",
       "title": "Selective probabilistic perfect state transfer and realization of state-restoring operator",
       "publisher": "Cornell University arXiv",
@@ -2481,6 +2662,25 @@
       "tags": [
         "needs_review",
         "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5aefbacb0cc074e5e8be36686fd21e400f15544cace904840599ccf304de8a3d",
+      "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 14:15:00 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "logical_qubits",
+        "needs_review",
+        "quantum_computing"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -2586,6 +2786,24 @@
       "publication_date": "2026-12-18",
       "publication_date_precision": "day",
       "publication_date_raw": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "54bab285a3a09429bc384ed00326b59751567f8bc8de1c4836e562f772311adb",
+      "title": "Sparrow Quantum Completes First Asian Hardware Installation at Singapore’s Centre for Quantum Technologies",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 13:03:29 +0000",
       "category": "quantum_physics",
       "tags": [
         "needs_review",
@@ -2920,6 +3138,24 @@
         "needs_review",
         "photonics",
         "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45c327810383a77884566bfa0f6ea94941b8ef56799b57b46a8a529f51d3ac6c",
+      "title": "Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for 2027 Sydney Deployment",
+      "publisher": "Quantum Computing Report",
+      "author": "Doug Finke",
+      "source_url": "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 21:33:13 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -3312,6 +3548,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "2daf6a14e0a42625088f798474b24f48f7563f14f614928d8190bca3211a3e3f",
+      "title": "Reading hidden polarization patterns with quantum light",
+      "publisher": "Science X Network",
+      "author": null,
+      "source_url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 15:20:01 EST",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "2c886e5090187705b8f482f40484889f1bca0a12da6ca9df5d874c825e5e6197",
       "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
       "publisher": "Resonance",
@@ -3519,6 +3773,24 @@
       "publication_date": "2026-12-18",
       "publication_date_precision": "day",
       "publication_date_raw": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "21d9c325b8d8eb02dce8202953718ad3dd72a8fe177314c37cc543c34f86df4b",
+      "title": "Swiss Quantum Initiative Commits CHF 30 Million ($34.57 Million USD) Across Four National TRL-Enhancing Quantum Platforms",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/swiss-quantum-initiative-commits-chf-30-million-34-57-million-usd-across-four-national-trl-enhancing-quantum-platforms",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 12:42:07 +0000",
       "category": "quantum_physics",
       "tags": [
         "needs_review",
@@ -3766,6 +4038,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "0a4c8395bf07764f2c2c1406ef6b5010277ac1efbdc9fb6e9abac15f4f82e4d9",
+      "title": "AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant Systems",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/afosr-and-lps-open-fy2027-inqs-solicitation-targeting-up-to-eight-novel-qubit-awards-for-fault-tolerant-systems",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 17:13:10 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "error_correction",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "09fe6712c9f73f2c59f76bb37b8244306cf9eeb3abd76974e0d72642f0e010e9",
       "title": "Comp-BP: a high-accuracy belief propagation decoder for real-time decoding of quantum stabilizer codes",
       "publisher": "Cornell University arXiv",
@@ -3886,6 +4177,43 @@
       "category": "quantum_physics",
       "tags": [
         "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "04b8282599411fca81f6e88887dc787cf8c3266cfb00f90ffe6b4f68078b889e",
+      "title": "Physicists discover a new way to control nuclear spins in silicon",
+      "publisher": "Science X Network",
+      "author": null,
+      "source_url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 09:40:06 EST",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "03b574518d66af80e2b888ca9798c21f655259ff004870941e01f24146f7864c",
+      "title": "Sparrow Quantum to Lead DKK 79.75 Million ($11.4 Million USD) OPTIC Copenhagen Photonic Quantum Test Centre",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Fri, 18 Dec 2026 12:56:42 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
         "quantum_physics"
       ],
       "summary": null,
