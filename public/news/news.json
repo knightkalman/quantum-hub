@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-19T10:47:58Z",
-  "last_successful_collection": "2026-12-19T10:47:56Z",
+  "generated_at": "2026-12-20T10:51:36Z",
+  "last_successful_collection": "2026-12-20T10:51:35Z",
   "collection_status": "success",
   "sources_succeeded": 8,
   "sources_total": 8,
@@ -23,7 +23,7 @@
       "source_id": "phys_org_quantum",
       "status": "success",
       "fetched": 30,
-      "new": 3
+      "new": 0
     },
     {
       "source_id": "quanta_magazine",
@@ -47,7 +47,7 @@
       "source_id": "the_quantum_insider",
       "status": "success",
       "fetched": 10,
-      "new": 5
+      "new": 0
     },
     {
       "source_id": "quantum_computing_report",
@@ -57,6 +57,98 @@
     }
   ],
   "items": [
+    {
+      "item_id": "f50fce82c3ea46574cbcc83b9276a31addeecce1d9f0e7ce493fd7ffb1eb51b1",
+      "title": "Quantinuum’s Three Helios Preprints Signal Shift From 2D Benchmarking to 3D Physics and Adaptive Execution",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/quantinuums-three-helios-preprints-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 15:44:38 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f14f9b1372d50af9c0ab7ee746f6fa997cd9dfcdd88d7537c2553fe9bdfcba39",
+      "title": "Alice & Bob’s “Shor Cuts” Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 14:46:51 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "logical_qubits",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a2825202f4f94ad7ee0f0ae459fcc709a9a0dbbbb2b599940dff148cd6d5a4b6",
+      "title": "Moth Benchmarks Quantum-Powered Go Feature Layer Across Quantinuum’s Helios and IBM’s Nighthawk r2",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/moth-benchmarks-quantum-powered-go-feature-layer-across-quantinuums-helios-and-ibms-nighthawk-r2",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 15:12:44 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "94b6047b7d338af4caaa5704144e472c49362655b175e164a606632d6a4e71b8",
+      "title": "Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication Technology Transfer",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 15:55:09 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "75d1032d90cc804c0fb537e27b44f00faa69886704013f75a5ceb260cf673ff5",
+      "title": "Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 16:10:51 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
     {
       "item_id": "693e369574ded2969d4e2d976a9220c5330e263b081397d9685797a75611dd07",
       "title": "Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control",
@@ -88,6 +180,98 @@
       "tags": [
         "needs_review",
         "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5b5c2ede465a1926f6855994ee17f5df8653e1ef613ecae318af4d460db597f9",
+      "title": "German Industry Association DIVQSec Publishes Position Paper Advocating Phased Hybrid PQC and QKD Deployment",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 16:03:15 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "55b60314723875f506acbe5ac796b30c874f9dd60a99e2afb1a3c762ab16573c",
+      "title": "Who’s News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI, QuSecure, and Zapata Quantum",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 17:22:44 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4e73e303b22742dfafa12c22807dd6409adfa84108ff2ea01e5a10205b102e59",
+      "title": "KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mapping PQC Compliance and Hybrid Pilot Benchmarks",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 16:40:59 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "46ef4ad0724e582e069b79a88de8bc4bde7f3c376f008b50aed350d02e0194a0",
+      "title": "Forschungszentrum Jülich and NTT Discover Chiral-Anomaly Transport Signatures in CMOS-Compatible Group-IV Semiconductor",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/forschungszentrum-julich-and-ntt-discover-chiral-anomaly-transport-signatures-in-cmos-compatible-group-iv-semiconductor",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 16:21:53 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3ab1234a1438ba994f7668bddb9ad7a7a1216d8dd50113a75657dec4afe8b973",
+      "title": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+      "publisher": "Quantum Computing Report",
+      "author": "Doug Finke",
+      "source_url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 19 Dec 2026 19:46:39 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_computing"
       ],
       "summary": null,
       "evidence_notes": null,
