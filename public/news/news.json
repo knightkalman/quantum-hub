@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-20T10:51:36Z",
-  "last_successful_collection": "2026-12-20T10:51:35Z",
+  "generated_at": "2026-12-21T13:00:48Z",
+  "last_successful_collection": "2026-12-21T13:00:46Z",
   "collection_status": "success",
   "sources_succeeded": 8,
   "sources_total": 8,
@@ -34,29 +34,3859 @@
     {
       "source_id": "arxiv_quant_ph",
       "status": "success",
-      "fetched": 0,
-      "new": 0
+      "fetched": 212,
+      "new": 199
     },
     {
       "source_id": "arxiv_quantum_ai",
       "status": "success",
       "fetched": 30,
-      "new": 0
+      "new": 10
     },
     {
       "source_id": "the_quantum_insider",
       "status": "success",
       "fetched": 10,
-      "new": 0
+      "new": 5
     },
     {
       "source_id": "quantum_computing_report",
       "status": "success",
       "fetched": 10,
-      "new": 10
+      "new": 6
     }
   ],
   "items": [
+    {
+      "item_id": "fe4c31ca9e3765754610c7796317a7ff6ca2f09671d0905ff6f7f2503a8922ff",
+      "title": "Reconfigurable superconducting quantum circuits enabled by microscale liquid-metal interconnects",
+      "publisher": "Cornell University arXiv",
+      "author": "Zhancheng Yao, Nicholas E. Fuhr, Nicholas Russo, David W. Abraham, Kevin E. Smith, David J. Bishop",
+      "source_url": "https://arxiv.org/abs/2603.09096",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing",
+        "superconducting"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fdcee202359e9e109b9fcabdfcc237d0463dfae6fdc2f2848eb184949a3e7c1e",
+      "title": "Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization",
+      "publisher": "Cornell University arXiv",
+      "author": "Nikhil Kodali, Soham Bhandary, Debasmita Bhoumik, Dhinakaran Vinayagamurthy, Phani Motamarri",
+      "source_url": "https://arxiv.org/abs/2612.29406",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fdc6d8be7119ee109b81c378c1b81c3f9cde4a7748f5268f30782d7a181c5b64",
+      "title": "Enhancing the power of a quantum heat engine via control of the system-reservoir coupling",
+      "publisher": "Cornell University arXiv",
+      "author": "Sabrina Burgardt, Julian Fe{\\ss}, Silvia Hiebel, Eric Lutz, Artur Widera",
+      "source_url": "https://arxiv.org/abs/2608.12055",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fc23cf2aa3c4f62cf825761b8845ea3ce60d9ba9b2606c5a4744f6c3167ad3d5",
+      "title": "Recovery Algorithm for Correlated Errors in Permutation-Invariant Quantum Codes",
+      "publisher": "Cornell University arXiv",
+      "author": "Omprakash Chandra, Yingkai Ouyang, Gopikrishnan Muraleedharan, Gavin Brennen",
+      "source_url": "https://arxiv.org/abs/2607.02346",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f91fd807c9e6f80aac22153835530aee87b9c307e3ed1e98540d688170fb1979",
+      "title": "Singleton Bounds and Optimal Stabilizer Constructions for Quantum Rank-Metric Codes",
+      "publisher": "Cornell University arXiv",
+      "author": "Ryutaroh Matsumoto, Ferruh \\\"Ozbudak",
+      "source_url": "https://arxiv.org/abs/2612.30645",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "effe01618db4cfce18d6c69cfdaf027e114746736b4a015b6d7789368a01b6e8",
+      "title": "Macroscopic position-position entanglement by photon recoil and Rydberg interaction",
+      "publisher": "Cornell University arXiv",
+      "author": "Xiao-Feng Shi",
+      "source_url": "https://arxiv.org/abs/2607.07167",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "neutral_atoms",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ee1520daf829661b6d573d26d91befd2dc783a95b7193774dba8331944bb4d11",
+      "title": "Generative Quantum-inspired Kolmogorov-Arnold Eigensolver",
+      "publisher": "Cornell University arXiv",
+      "author": "Yu-Cheng Lin, Yu-Chao Hsu, I-Shan Tsai, Chun-Hua Lin, Kuo-Chung Peng, Jiun-Cheng Jiang, Yun-Yuan Wang, Tzung-Chi Huang, Tai-Yue Li, Kuan-Cheng Chen, Samuel Yen-Chi Chen, Nan-Yow Chen",
+      "source_url": "https://arxiv.org/abs/2605.04604",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ebe3e996512e51321db51e9451116bebc35fce8258ca383151ce9160624cb9b5",
+      "title": "Low-Schmidt-rank approximation of bipartite pure quantum states",
+      "publisher": "Cornell University arXiv",
+      "author": "Nathaniel Johnston, Chi-Kwong Li",
+      "source_url": "https://arxiv.org/abs/2612.31197",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e87ac6bc5deb999b3bfc7467668f6d1292e619cc3cb1225a34095c70e1f8ce2b",
+      "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
+      "publisher": "Cornell University arXiv",
+      "author": "Quoc Chuong Nguyen",
+      "source_url": "https://arxiv.org/abs/2612.30114",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e80f46a498f79a0dd1303ad9b5305fba49fa6569c37d57cb09d25e4b6b65774b",
+      "title": "Reconstructing rotational coherence with nonresonant ultrafast pulses: Interferometric suppression of single-population readout bias",
+      "publisher": "Cornell University arXiv",
+      "author": "J. Martin Berglund, J. A. Franco-Villafa\\~ne",
+      "source_url": "https://arxiv.org/abs/2612.29702",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e6d412b5abe7c8a137351685187801609fd965c9151ce527336b972bdc9af025",
+      "title": "Quantum repeater false heralds: high-loss channel impacts",
+      "publisher": "Cornell University arXiv",
+      "author": "Arash Ahmadi, Jasminder S. Sidhu, Patrick M. Ledingham, Markus Krutzik, Daniel K. L. Oi, Mustafa G\\\"undo\\u{g}an",
+      "source_url": "https://arxiv.org/abs/2612.31116",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e517aa11ef0a063d4e5c550800d9616b254bfe88d81227d2c5252319c9627959",
+      "title": "Electron Double-Slit Interference in a Single Transit",
+      "publisher": "Cornell University arXiv",
+      "author": "Ju Gao, Fang Shen",
+      "source_url": "https://arxiv.org/abs/2612.30949",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e44ae3a754648e83c463fb6611745ca37f6a6a531695dd146ecc997796cca212",
+      "title": "Ancilla-Depth Phase Diagrams for Quantum Reference-Frame Comparison",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2607.12947",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e44a09a381e6aa24f13763dddebfa226700437355792057466e90d601f73160d",
+      "title": "Quantum Kovacs Effect and the Role of Bath-Induced Coherence",
+      "publisher": "Cornell University arXiv",
+      "author": "Jonas Lampp, Franklin L. S. Rodrigues, Heinz-Peter Breuer",
+      "source_url": "https://arxiv.org/abs/2612.31182",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e1c6de0609ef20fd2a1e546b5bab9e481cfaa79897b8129baad86de142a45f1d",
+      "title": "Compression of 2D quantum circuits with belief propagation",
+      "publisher": "Cornell University arXiv",
+      "author": "Sean Casey, Niall F. Robertson",
+      "source_url": "https://arxiv.org/abs/2612.31134",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e10605aa2b07ab6793688c5c1a03e0c0f3fe01fe10ddd624b04143ce31329273",
+      "title": "Competing nonlinearities in atom-based quantum transduction",
+      "publisher": "Cornell University arXiv",
+      "author": "James C. Bainbridge, Thomas B. Smith, Gargi Tyagi, John G. Bartholomew, Andrew C. Doherty, Michael J. Steel, Mikolaj K. Schmidt",
+      "source_url": "https://arxiv.org/abs/2612.30250",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "dedcdb9d22015493838f819dd0e987eb0bd4908f59abfadfbd7b8b5da3f96655",
+      "title": "Necessary conditions for the Markovian Mpemba effect",
+      "publisher": "Cornell University arXiv",
+      "author": "Ido Avitan, Roee Factor, David Gelbwaser-Klimovsky",
+      "source_url": "https://arxiv.org/abs/2603.04567",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "de481efedeb2ce5be8f8d43bce68409b72890975e1942544af9e17d3a96bef62",
+      "title": "Hybrid Quantum-Classical Machine Learning Algorithms for Multi-Output Time-Series Forecasting at Utility Scale",
+      "publisher": "Cornell University arXiv",
+      "author": "Mackenson Polch\\'e, Varun Puram, Aditi Lal, Weronika Golletz, Joan \\'Etude Arrow, Vardaan Sahgal, Kumar Ghosh, Giorgio Cortiana, Corey O'Meara",
+      "source_url": "https://arxiv.org/abs/2605.24252",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "dc8ed6cc5ab4f7d0b1f34e337f33dc6398626d55317c44ffd39daa13acb0b46f",
+      "title": "Complementarity relations of delayed-choice quantum eraser in the presence of quantum obstacle",
+      "publisher": "Cornell University arXiv",
+      "author": "Vanshika Yadav, Sandeep Mishra",
+      "source_url": "https://arxiv.org/abs/2612.30499",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "dc267f26cb41a657003972a6f521499d1c79189e842b7fa4abbef755f77d059a",
+      "title": "Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage",
+      "publisher": "Cornell University arXiv",
+      "author": "Xianglun Ma, Junyan Zhu, Tianhao Ren, Peihao Huang, Huixin Zhou, Qiuhao Chen, Feng Xiong",
+      "source_url": "https://arxiv.org/abs/2612.30444",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "error_correction",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "db17aa922b00b982c87780a0b75de5ce59ae92f778c175e7f4535cdfcfd58922",
+      "title": "A Symplectic Proof of the Quantum Singleton Bound",
+      "publisher": "Cornell University arXiv",
+      "author": "Frederick Dehmel, Shilun Li",
+      "source_url": "https://arxiv.org/abs/2602.20186",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d8ed53126323aa9db82310349b1b04663067eed4539bbd92b11ae9e1d2dc19d3",
+      "title": "Terrestrial Gravitational Wave Detection with Atom Interferometers",
+      "publisher": "Cornell University arXiv",
+      "author": "Michael Werner, Ashkan Alibabaei, Naceur Gaaloul",
+      "source_url": "https://arxiv.org/abs/2609.01227",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d896e5f8e16c5f4ff2c8f90b4bd7456cb6336479005d9748f64d2e8ba8edea4a",
+      "title": "Exact many-body scars of generic spin models from singlet covers",
+      "publisher": "Cornell University arXiv",
+      "author": "Camilla Polvara, William Witczak-Krempa",
+      "source_url": "https://arxiv.org/abs/2611.29754",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics",
+        "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d888d328443433e56a4dfa4dd64b91e438a4676babe13c39c2478ffc45313375",
+      "title": "A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks",
+      "publisher": "Cornell University arXiv",
+      "author": "J. Petrovic, M. Wu, N. Kuznetsov, Z. Li, T. Kippenberg, T. Brydges",
+      "source_url": "https://arxiv.org/abs/2612.25427",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d87761aea3f811205f77c00a062e9149e5760eaf0957764d8f4b860e2c3ab832",
+      "title": "Experiment-compatible measurement--feedback quantum state preparation with reinforcement learning",
+      "publisher": "Cornell University arXiv",
+      "author": "Xiaotian Nie, Tao Zhang, Linghui Chen",
+      "source_url": "https://arxiv.org/abs/2606.13005",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d8711c0f978eae72dceba82cdf3ffdbb968c01246323f801d3b728db2c8bb996",
+      "title": "A Cohomological Characterization of the Clifford Hierarchy",
+      "publisher": "Cornell University arXiv",
+      "author": "Junaid Aftab",
+      "source_url": "https://arxiv.org/abs/2610.06699",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d6f4a4fdd87e8cbb50b46dcc39d0206401178de32805e5259b9c594d79f94d0c",
+      "title": "Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Super-Quadratic Advantage Regimes",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/open-quantum-institute-google-quantum-ai-microsoft-and-nvidia-catalog-24-super-quadratic-advantage-regimes",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 07:42:25 +0000",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d532b30a18c3dd57610455035df8d13fa73f203fe7a2a6c9a2f7f3c9ca766639",
+      "title": "Magic of Kitaev spin liquids",
+      "publisher": "Cornell University arXiv",
+      "author": "Eleonora Lamma, Tim Bauer, Marcello Dalmonte, Mario Collura",
+      "source_url": "https://arxiv.org/abs/2608.25929",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d3e2bf4a49ff14a2bdb8d93ea20df275382c5cbd85baf3b38d6af091925fc9eb",
+      "title": "Symmetry breaking and chirality rectification in period-tripled nonlinear oscillators",
+      "publisher": "Cornell University arXiv",
+      "author": "Yingming Yan, Tze Ue Ngai, C. Han, H. B. Chan",
+      "source_url": "https://arxiv.org/abs/2612.30105",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d32f10538ef26b79dd2207191c4ad663bf6eb0600d330345591e81d2ae384192",
+      "title": "Local and Global Erasure of Distributed Records",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2608.05753",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d2bd0477e1a6ac0814dc484213a7764d098a5fab94ef777bf4d793037305b707",
+      "title": "QC PRISM Search: Quantum and Classical Query Methods for Finding Rare Dynamical Regimes",
+      "publisher": "Cornell University arXiv",
+      "author": "Harsh Milind Tirhekar, Chandrajit Bajaj",
+      "source_url": "https://arxiv.org/abs/2607.21995",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d1672e9285b34c0df696ca54afe39846ca8c9c809978c7b9d696d3032439171b",
+      "title": "Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization",
+      "publisher": "Cornell University arXiv",
+      "author": "Yair Be'ery, Sergei V. Isakov, Nir Weinberger, Ohad Aharon, Ishay Be'ery, Tomer Raviv, Eliran Elisha, Stephen P. Jordan",
+      "source_url": "https://arxiv.org/abs/2612.29786",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cbd832db85edbd62b98c1b2e890179a3e7ede8d6be2941f6e2672ab32f207947",
+      "title": "Exact stabilizer lengths for addressable transversal phase gates",
+      "publisher": "Cornell University arXiv",
+      "author": "Qiwei Zhang (University of Melbourne), Weijian Liu (Georgia Institute of Technology)",
+      "source_url": "https://arxiv.org/abs/2612.29978",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cb0ca32b1ab75eb997d39169a1ee06c4be6fe3ca7b9de493f0f25de59c9ddfac",
+      "title": "Semiclassical $\\hbar$-Expansion of Stationary States in the Wigner-Weyl Formalism",
+      "publisher": "Cornell University arXiv",
+      "author": "Zhengli Wu, Tan X. Nguyen, Pieter W. Claeys, Anatoli Polkovnikov",
+      "source_url": "https://arxiv.org/abs/2612.29744",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "caedc028a53c5292e2bb15c1d62f842773c3a7839b3408b4b696aa0328225bba",
+      "title": "Bounds for classical bit storage in a thermalizing qubit under repeated projective measurements",
+      "publisher": "Cornell University arXiv",
+      "author": "Bruno R. Carmo, Guilherme Zambon, Lucas Chibebe C\\'eleri, Diogo O. Soares-Pinto",
+      "source_url": "https://arxiv.org/abs/2304.05843",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cadf12783189801fe4ccd98d03741444b1fed945c07db9b40766db9d9fae9064",
+      "title": "Momentum-space decomposition of a refracted photon state and its Fermi-Dirac statistical constraints",
+      "publisher": "Cornell University arXiv",
+      "author": "Haisheng Yan",
+      "source_url": "https://arxiv.org/abs/2612.29921",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ca512c812c644a229c35d32e822285cd648c086946553ae5683dd806d6ddbb6c",
+      "title": "Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory",
+      "publisher": "Cornell University arXiv",
+      "author": "Osama M. Nayfeh",
+      "source_url": "https://arxiv.org/abs/2612.29639",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c9e01b4372bd060696711ce9e4bb960f4af2aada7b533c0f002aad58afd22337",
+      "title": "Quobly and STMicroelectronics Detail 28nm FD-SOI CMOS Architecture and Cryogenic Design Kit for 300mm Silicon Spin Qubits",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/quobly-and-stmicroelectronics-detail-28nm-fd-soi-cmos-architecture-and-cryogenic-design-kit-for-300mm-silicon-spin-qubits",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 04:51:23 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c7d091c766c85a7c30350b3a535d6a70f5dacf643577228648d33f43e323c0fa",
+      "title": "Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations",
+      "publisher": "Cornell University arXiv",
+      "author": "Claude Cr\\'epeau, R\\'emi Ligez, Gurleen Padda, Dave Touchette",
+      "source_url": "https://arxiv.org/abs/2612.29974",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c6701a437efddde7183b00b95bdb9a51f924ef87d95aa31a3f03ffff9ce369e2",
+      "title": "Numerical study of boson mixtures with multicomponent continuous matrix product states",
+      "publisher": "Cornell University arXiv",
+      "author": "Wei Tang, Beno\\^it Tuybens, Jutho Haegeman",
+      "source_url": "https://arxiv.org/abs/2512.24998",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c387256c08cc3d12ca0c35475629d339c10ca0a98f4c308f782ba598404a1e2e",
+      "title": "Variational Quantum Eigensolver Potential Energy Curves of Dicarbon and Thioformaldehyde: Role of the Active Space, Reference Determinant, and Orbital Choice",
+      "publisher": "Cornell University arXiv",
+      "author": "Nambury Surendra Babu",
+      "source_url": "https://arxiv.org/abs/2612.30331",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c345882bbcecc6d2671d700c94f5fe824fc9a6b9b759e6039ec542767a438b45",
+      "title": "Tunable transmission in extended Su-Schrieffer-Heeger models: effects of next-nearest-neighbor hopping and non-Hermiticity",
+      "publisher": "Cornell University arXiv",
+      "author": "Syeda Rafisa Rahaman, Shreekantha Sil, Nilanjan Bondyopadhaya",
+      "source_url": "https://arxiv.org/abs/2606.15245",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c300d8399c4142b82ef7707c89db091f70fd790490cf7db04ca347623386b92f",
+      "title": "Maximal Classicalization of Finite-Group Quantum Reference-Frame Noise",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2607.12968",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "be970ce47987a6819abd36da1d14007eabdb4129aec3c157ad7235b9ba8149ad",
+      "title": "Three-Time Predictability and Quantum Random Number Generators",
+      "publisher": "Cornell University arXiv",
+      "author": "Francesco Carli, Dario Melegari, Paolo Solinas",
+      "source_url": "https://arxiv.org/abs/2612.31219",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bc6acd85b142c0a23c77d23b8408d0ca19c278e6887a23b6c80797e91cb428a2",
+      "title": "QTN-RQNN: Quantum Tensor Network-Based Recurrent Quantum Neural Network",
+      "publisher": "Cornell University arXiv",
+      "author": "Amit S. Patel, Himanshu R. Patel, Bikash K. Behera, Pranav Mehta, Ghanshyam Tejani, David Bassir, Deepak Parashar",
+      "source_url": "https://arxiv.org/abs/2610.13694",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ba3c926aa450e9e26bbec1a1e3267ad7bcbbb28311e363f52822d31cd0d996c6",
+      "title": "Effects of boundary conditions on quantum nanoresonators: decoherence-free subspaces",
+      "publisher": "Cornell University arXiv",
+      "author": "Humberto C. F. Lemos, Thiago Cordeiro, Adelcio C. Oliveira",
+      "source_url": "https://arxiv.org/abs/2511.05264",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b69c0b08e2dba1a2482a81197a3f98a3a6d823d04243219dcbe09b23e76673d3",
+      "title": "Manhattan-Style Josephson Junction Arrays for Compact Low-Loss Quantum Circuits",
+      "publisher": "Cornell University arXiv",
+      "author": "Leo Tuuliainen, Jukka-Pekka Kaikkonen, Richa Mitra, Elsa T. Mannila, Jorden Senior, Mikael Kervinen",
+      "source_url": "https://arxiv.org/abs/2612.30957",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing",
+        "superconducting"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b5635ca96964bba501e36f4fe50373a117469db2e8f5f0f29bf22adf17fae94c",
+      "title": "Absolutely maximally entangled states in composite dimensions beyond product constructions",
+      "publisher": "Cornell University arXiv",
+      "author": "Palash Pandya",
+      "source_url": "https://arxiv.org/abs/2612.00509",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b203f98cb6a52f3885ae735c2689e6566847d41321f1fb770cdbeac1e5266004",
+      "title": "Entanglement Requirements for Coherent Enhancement in Detectors",
+      "publisher": "Cornell University arXiv",
+      "author": "Zachary Bogorad, Roni Harnik",
+      "source_url": "https://arxiv.org/abs/2605.08337",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b10ad36da3f3afe1b825114076f0a09e165dacc41506a4dca81ed76687be37bf",
+      "title": "Quantum walker trapped by self-similarity of the Sierpi\\'nski carpet",
+      "publisher": "Cornell University arXiv",
+      "author": "Tomasz Sowi\\'nski",
+      "source_url": "https://arxiv.org/abs/2608.04844",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b012e75730700bac1763b2295b8d1886ac9909c841f5590c4fd4915178152f4b",
+      "title": "Scalable quantum-enhanced greedy algorithm for maximum independent set problems",
+      "publisher": "Cornell University arXiv",
+      "author": "Elisabeth Wybo, Jami R\\\"onkk\\\"o, Olli Hirviniemi, Jernej Rudi Fin\\v{z}gar, Martin Leib",
+      "source_url": "https://arxiv.org/abs/2601.21923",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "af0b661aaec21baf9a953523075b6a7e22fe357f7e3104cfab6159c14dff78cb",
+      "title": "Benchmarking Zero-Setup Quantum Circuit Simulators",
+      "publisher": "Cornell University arXiv",
+      "author": "Arul Rhik Mazumder, Hovnatan Karapetyan, Mohammed Zuhair Mullath, Rudy H. Tanin, Hrant Gharibyan, Hayk Tepanyan",
+      "source_url": "https://arxiv.org/abs/2607.09882",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ad7a88b5f086966cf01ab04ae1333b7e78ec1fc373c4c03e1510d80433abc56e",
+      "title": "Jastrow States on Graphs: Entanglement, Parent Hamiltonians, and Criticality",
+      "publisher": "Cornell University arXiv",
+      "author": "Lucio De Simone, Lorenzo Capra, Roberto Franzosi",
+      "source_url": "https://arxiv.org/abs/2612.30571",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_mechanics",
+        "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "aab29428255ecd3b1a3ad251995c1bb3d40f809fd0a56b4a5223975cbfb265ec",
+      "title": "Germany Launches €9 Million Quantum Communication Project OrQa",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 09:42:36 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "aa7190fb373d302bf027c055b9ce51b545d05ed2b91598acaf6b68df627045af",
+      "title": "Finite Quantum Histories: Holonomy Spectra, Minimal Clocks, and Exact Clock-Change Covariance",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2608.05748",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a8be1846513260ca6452b281b6db87fa88c2dab7160404f74865591f936adf61",
+      "title": "A Quantum Model from the Riemann-Siegel Formula",
+      "publisher": "Cornell University arXiv",
+      "author": "Germ\\'an Sierra",
+      "source_url": "https://arxiv.org/abs/2611.31116",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a7a65f9a32b87051fc851b23776e26d439804369314b1b0988e0384caa508010",
+      "title": "Finite-Element Matrix Product States for Continuum Models in One Dimension",
+      "publisher": "Cornell University arXiv",
+      "author": "Akshay Shankar, Karel Van Acoleyen, Jutho Haegeman",
+      "source_url": "https://arxiv.org/abs/2606.14873",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a58339b27e1cc2b9e988d8db1ba648edd4ea8c146652ea0c675bed477e6936d2",
+      "title": "Optimal Resource Scaling for Early Fault Tolerant Iterative Quantum Phase Estimation under Cost Error Tradeoffs",
+      "publisher": "Cornell University arXiv",
+      "author": "Mrudula A Mahindrakar, Avhishek Chatterjee",
+      "source_url": "https://arxiv.org/abs/2609.40128",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a4d3113e4a54a948b53a89b27379240b406fd2aec60c0a2b8df942b3c4dc0227",
+      "title": "Feasibility-driven QAOA with penalty scheduling",
+      "publisher": "Cornell University arXiv",
+      "author": "Francesco Ferrari, Matteo Vandelli, Daniele Dragoni",
+      "source_url": "https://arxiv.org/abs/2606.25117",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a43a3b6a102daf978868daaaa957bdbb30a5acfe6c94a3755a529827381aae0e",
+      "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
+      "publisher": "Cornell University arXiv",
+      "author": "Ryu Hayakawa",
+      "source_url": "https://arxiv.org/abs/2612.31234",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a1e3f947e3a224415849feb7e456dd4fe6df1bfeb89d1f11219cfd2237266301",
+      "title": "Quantum reinforcement learning in dynamic environments",
+      "publisher": "Cornell University arXiv",
+      "author": "Oliver Sefrin, Manuel Radons, Lars Simon, Sabine W\\\"olk",
+      "source_url": "https://arxiv.org/abs/2507.01691",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a1b020078da379c9af25c9347e7771217f2f178a22d0404694e04dfd6c4ec8ca",
+      "title": "Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures",
+      "publisher": "Cornell University arXiv",
+      "author": "Suman Sarkar, Hugo Levy-Falk, Oc\\'eane Capelle, Daniel Medina-Lopez, Cynthia Banga-Kpako, Kenji Watanabe, Takashi Taniguchi, Yannick Chassagneux, Christophe Voisin, St\\'ephane Campidelli, Jean-S\\'ebastien Lauret",
+      "source_url": "https://arxiv.org/abs/2612.31332",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9e3de0f284f63f74536cfdd463c1347959832c3b02b1243bac74feec61b08f5f",
+      "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
+      "publisher": "Cornell University arXiv",
+      "author": "Ha Cong Nguyen, Maxime M\\'edevielle, Francesco Arzani",
+      "source_url": "https://arxiv.org/abs/2612.29525",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9cb243c7e096e958c8315cde9a9d9519e98c7e97c5429bca6818eb340c5d4daf",
+      "title": "Frame-based simulation of Lindblad dynamics via continuous-time Markov chains",
+      "publisher": "Cornell University arXiv",
+      "author": "Sam Slezak, Omar Fawzi, Tony Jin, Daniel Stilck Fran\\c{c}a, Mischa Woods",
+      "source_url": "https://arxiv.org/abs/2612.30780",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9c590fdf9907a032a861d5aecf1eeff396cd36331eb58d0be348f25d40f60c58",
+      "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
+      "publisher": "Cornell University arXiv",
+      "author": "Xiaotian Nie, Yuqing Wang, Tao Zhang, Linghui Chen",
+      "source_url": "https://arxiv.org/abs/2612.30517",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9bc7354127e5d21e9e3829994090074ddcf0c0887388f3a67cdea2315aaf27ef",
+      "title": "Testing nonstabilizerness only with stabilizer states",
+      "publisher": "Cornell University arXiv",
+      "author": "Hyukjoon Kwon",
+      "source_url": "https://arxiv.org/abs/2509.25790",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9bc3141481b9aedd51736167dccaf8cb39befda5c4bf633dcc1585dda5eb9d62",
+      "title": "Constrained Quantum Imaginary Time in Krylov Space",
+      "publisher": "Cornell University arXiv",
+      "author": "Daniele Cuomo, Luis Cort Barrada, Micha{\\l} Studzi\\'nski, Robert van Leeuwen",
+      "source_url": "https://arxiv.org/abs/2611.07800",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9b87e3fe9fa7dd6e362056a062441cb6bbe401cb3af62333655b7bfd2dd87dc1",
+      "title": "A single-use criterion for positive quantum capacity in discrete quantum convolution with pure environments",
+      "publisher": "Cornell University arXiv",
+      "author": "Chunhe Xiong, Sunho Kim, Hongyin Zhao, Shao-Ming Fei",
+      "source_url": "https://arxiv.org/abs/2612.30073",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9b8273bdae6d88a31e795a0ec53c9ae699f5f2dbf343c5704d17e045053f5248",
+      "title": "Time of arrival in the semiclassical regime for Gaussian wave packets",
+      "publisher": "Cornell University arXiv",
+      "author": "Mathieu Beau, Maximilien Barbier, Vincent Bucourt",
+      "source_url": "https://arxiv.org/abs/2609.19027",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9944acef98b70dedd7bc8bdc1c1cf3919cf64140ceba1b3db201fc9247579725",
+      "title": "Comment on 'Thermodynamic Principle for Quantum Metrology'",
+      "publisher": "Cornell University arXiv",
+      "author": "Shane Dooley, Michael J. Kewming, Mark T. Mitchison, John Goold",
+      "source_url": "https://arxiv.org/abs/2205.11411",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "984cc4a141f123fe97916e91ffed99e8c8ef93d5e6168e495ac2a315b2ada195",
+      "title": "Learning Clifford-structured quantum unitaries and Hamiltonians",
+      "publisher": "Cornell University arXiv",
+      "author": "Arkopal Dutt, Dale Jacobs, John Jeang, Saeed Mehraban, Vladimir Podolskii",
+      "source_url": "https://arxiv.org/abs/2608.09912",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics",
+        "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "956340f0855d3579c92b04605a310e5762693f2e9002d8c53bb8ec226c6f94a6",
+      "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
+      "publisher": "Cornell University arXiv",
+      "author": "Nambury Surendra Babu",
+      "source_url": "https://arxiv.org/abs/2612.30468",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "92649209d5f95b1393a86771b8f6beb244d4ce243a4c9ff6c268e233c95ca70a",
+      "title": "Quantum limits of critical sensing from emitted fields",
+      "publisher": "Cornell University arXiv",
+      "author": "Polina Blinova, Kai Wang",
+      "source_url": "https://arxiv.org/abs/2609.15974",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9171a1eaa1ae0ac9f9c09d5b44d541c48c4b708407d42d9177bd4e8cd52461a4",
+      "title": "Fixed-Boost Wigner Noise: Strict Trace-Distance Contraction without Quantum Degradability",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2607.12994",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "90c8f704798e07c0b6597515dfd386fa325204d7f47aa0e06fae29a1e63c2e17",
+      "title": "Simultaneous magic trapping for two atomic transitions via polarization engineering",
+      "publisher": "Cornell University arXiv",
+      "author": "P. Sekhar, E. Sol\\'e Cardona, N. Antolini, A. Fioretti, C. Gabbanini, M. Lepers, G. Modugno, P. Lombardi, G. Ferioli",
+      "source_url": "https://arxiv.org/abs/2612.30783",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "90a16373e9fcf58c78ae051197c20b15e159d63ed920c6d1df88f482f476a243",
+      "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
+      "publisher": "Cornell University arXiv",
+      "author": "Vidur Jannapureddy, Huan-Hsin Tseng",
+      "source_url": "https://arxiv.org/abs/2612.30689",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8fb0bca9dff0018d61cde129938c72c618349071a0a60c223e53ae5ab7b01702",
+      "title": "When does numerical pulse optimization actually help? Error budgets, robustness tradeoffs, and calibration guidance for transmon single-qubit gates",
+      "publisher": "Cornell University arXiv",
+      "author": "Rylan Malarchick",
+      "source_url": "https://arxiv.org/abs/2511.12799",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing",
+        "superconducting"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8ee77b41674a01d6806fd42239e9891779872f70c61ec21d0eca26ada349b081",
+      "title": "Sequential LOCC Operation of Networked Quantum Batteries: Ising Criticality and Coherent versus Dissipative Feedback",
+      "publisher": "Cornell University arXiv",
+      "author": "Md Shoyib Hassan, Hasibul Hasan",
+      "source_url": "https://arxiv.org/abs/2612.29887",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8de9b0869957db4b7f1614996d2de483df7d1b6f209660a73145eaec1b4fdec9",
+      "title": "Jamming Extensions of Quantum Correlations Lead to Superluminal Signaling",
+      "publisher": "Cornell University arXiv",
+      "author": "Ravishankar Ramanathan, Xie Sicheng, Micha{\\l} Eckstein, Pawe{\\l} Horodecki",
+      "source_url": "https://arxiv.org/abs/2608.20247",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8b716549f589f775b94b7726e9752f840ab68b382784a3f815fa95e173920a7e",
+      "title": "Upper Quantum Tur\\'an Numbers",
+      "publisher": "Cornell University arXiv",
+      "author": "Abdulrahman Sahmoud",
+      "source_url": "https://arxiv.org/abs/2612.30075",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "88d733c24ab4bd1c5773228032660c60beb59fe6b8dcf05667572ce2b1d9e4dd",
+      "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
+      "publisher": "Cornell University arXiv",
+      "author": "Francesco Paganelli, Michele Grossi, Joana Fraxanet, Pedro Rivero, Vedran Dunjko, Jordi Tura, Enrique Rico",
+      "source_url": "https://arxiv.org/abs/2612.29543",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "87c10bc1959389dac0c7228ee1744842f893bd86ad4d98591b0cf8dd5abce8cc",
+      "title": "Non-Markovianity as a Resource for Continuous Sensing",
+      "publisher": "Cornell University arXiv",
+      "author": "Jan Carlo Schumann, Robert Mattes, Albert Cabot, Igor Lesanovsky, Parvinder Solanki",
+      "source_url": "https://arxiv.org/abs/2612.30898",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "85543aca2afb4b7236202abecba89e4ad21ff2702b145a7ad84e956891527486",
+      "title": "Predictive Holonomy and Minimal Completion of Coarse Dynamics",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2610.13951",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "83dada1367b98b9686e9ed10612e2ae15a863a53159644e7fccc6875c55136f5",
+      "title": "A high-performance quantum pulse gate in thin-film lithium niobate",
+      "publisher": "Cornell University arXiv",
+      "author": "Silia Babel, Alejandra Alarc\\'on, Laura Serino, Christian Golla, Laura Bollmers, Sebastian Lengeling, Jiayu Yang, Bernhard Reineke, Christof Eigner, Benjamin Brecht, Marko Lon\\v{c}ar, Laura Padberg, Christine Silberhorn",
+      "source_url": "https://arxiv.org/abs/2608.09346",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "82efed3d262699367d51bebd1bef2af0123ff7e2377900cf07899a5b70444079",
+      "title": "Anderson noise avalanche and sudden coherence destruction in photonic Su-Schrieffer-Heeger chains with random off-diagonal disorder",
+      "publisher": "Cornell University arXiv",
+      "author": "Maksim Antsukh, Vladislav Stefanov, Andre Stefanov, Dmitri Mogilevtsev",
+      "source_url": "https://arxiv.org/abs/2612.31207",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8239f4da240afd03977b8108816f38d76cea15bec5078e7ecb5b47fdde6e19d1",
+      "title": "Temperature-dependent polarizability phases from cavity-mediated electron correlations",
+      "publisher": "Cornell University arXiv",
+      "author": "Rhythm Anand, Jacob Horak, Dominik Sidler",
+      "source_url": "https://arxiv.org/abs/2608.16593",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "800d5fb8afca0761168cb17163b6733bd0262b4685ca22d9f1583e896f3c67c2",
+      "title": "Optimal Asymptotic Conversion Rates under Thermal Operations and Additional Symmetry Constraints",
+      "publisher": "Cornell University arXiv",
+      "author": "Yosuke Mitsuhashi, Hiroyasu Tajima",
+      "source_url": "https://arxiv.org/abs/2612.30361",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7f78a45806078ecff2840a1f6b3c0364f1bc6f9745c2a3ff4898cdadde8b8a66",
+      "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
+      "publisher": "Cornell University arXiv",
+      "author": "David Aguirre, Mikel Sanz",
+      "source_url": "https://arxiv.org/abs/2612.29527",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7ed5d71af3c6cf0ce2e19c10e415707a4e5d9e5fb06593ecfa4e50eb5992ff73",
+      "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
+      "publisher": "Cornell University arXiv",
+      "author": "J. J. Lou, R. M. Oszwaldowski, A. R. Mills, E. Acuna, M. D. Reed, J. J. Lutz, S. Misra, W. Mengesha, P. A. Sharma, D. R. Luhman, R. M. Jock, S. G. Carter",
+      "source_url": "https://arxiv.org/abs/2612.31347",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7cffcfcc2933b0976627c47b7a114543b7b4f0c59cee76446f2da195f2852d9b",
+      "title": "Measurement order and the minimum number of syndrome extraction rounds",
+      "publisher": "Cornell University arXiv",
+      "author": "Qiwei Zhang, Weijian Liu",
+      "source_url": "https://arxiv.org/abs/2612.31101",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7c6c1a8f30f35343a7fa46f34ec45abdbde7e1e4bd7b81f4f173c52c33ebceaa",
+      "title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
+      "publisher": "Resonance",
+      "author": "Resonance",
+      "source_url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 09:28:50 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7a2eca232c3c48b448b6cc45f572ee0cdeda87d580a291bf269fa4a4ee6858ca",
+      "title": "Prelocality No-Go Theorems and Exactly Solvable Relational History Hamiltonians",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2610.14081",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics",
+        "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "794290b56060157208a05ab609004ecf17897e53440df9fca1e35c52bf2ebb08",
+      "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
+      "publisher": "Cornell University arXiv",
+      "author": "V. Lenzotti, R. Fioresi",
+      "source_url": "https://arxiv.org/abs/2612.31319",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "792f3073c5112b9ed0b55cebf15ae2003d6053486da38b352493e78cfe5e0160",
+      "title": "Researchers Release QVerBench and QVerLink to Automate Qiskit Code Migration Across Breaking SDK Versions",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/researchers-release-qverbench-and-qverlink-to-automate-qiskit-code-migration-across-breaking-sdk-versions",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 05:59:17 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "77ede663b9ccc5cafe184d84888e2f71f5e3b52a4ffd1fb7ce73fa5d57fcbcb2",
+      "title": "Deterministic Creation of Large Photonic Multipartite Entangled States with Group-IV Color Centers in Diamond",
+      "publisher": "Cornell University arXiv",
+      "author": "Gregor Pieplow, Yannick Strocka, Mariano Isaza-Monsalve, Joseph H. D. Munns, Tim Schr\\\"oder",
+      "source_url": "https://arxiv.org/abs/2312.03952",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "76a4b3c61d5416532d826c9a7157438dfc7696e470c3f9d457414e1c92419dd6",
+      "title": "Floquet-coherence-induced nonequilibrium energy transport in a driven spin-boson model with noncommuting bath couplings",
+      "publisher": "Cornell University arXiv",
+      "author": "Xiufeng Cao, Chen Wang, Dahai He",
+      "source_url": "https://arxiv.org/abs/2612.30401",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "763dfe4c01e913c2e4bc5a54d2f653667515482172e281a15de5a3df71f8ead3",
+      "title": "Two Resource Thresholds for Entanglement in Collective Atomic Dark States",
+      "publisher": "Cornell University arXiv",
+      "author": "Yuyao Jian",
+      "source_url": "https://arxiv.org/abs/2612.31320",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "761d262b0a3fcbbf6334ce8127fab91cfbedf093fa56e7784051394f80d35629",
+      "title": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and Outlines Ten Actions to Scale Industrial Adoption",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/fundacion-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-actions-to-scale-industrial-adoption",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 05:15:35 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "761c767bfbf4f42b372081c3324c9c51618999d1dbecd1154e5a82cb54559322",
+      "title": "Tunable flat bands and exceptional points in the non-Hermitian Creutz ladder",
+      "publisher": "Cornell University arXiv",
+      "author": "Debashish Dutta, Sayan Choudhury",
+      "source_url": "https://arxiv.org/abs/2512.20614",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "752e5ff43b3eb60a54dfcd7be9cbee820f06a2818ea001da3c012046de5bde05",
+      "title": "Field-Resolved Terahertz Superbunching Driven by Bright Squeezed Vacuum",
+      "publisher": "Cornell University arXiv",
+      "author": "Xu Sun, Zhihui Lyu, Yuxuan Zhang, Mingyue Wang, Haizhong Wu, Tao Jiang, Jinlei Liu, Xiaowei Wang, Jing Zhao, Dongwen Zhang, Zengxiu Zhao",
+      "source_url": "https://arxiv.org/abs/2612.31104",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "72a4364c967141680bcabbc7343419451a5e7dcef5d1529e5d05d2b67d473bf5",
+      "title": "Unitary evolution, determinism and reversibility, and entropy conservation",
+      "publisher": "Cornell University arXiv",
+      "author": "Gabriele Carcassi, Tobias Thrien, Christine A. Aidala",
+      "source_url": "https://arxiv.org/abs/2612.29586",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "71b703eaa618d9a544c1ca74a61b3d6dcae3d7b6cdf7c825b4bee32c1de5561b",
+      "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
+      "publisher": "Cornell University arXiv",
+      "author": "Paige Raun, Mattias Ehatamm, Runzhou Tao",
+      "source_url": "https://arxiv.org/abs/2612.29725",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "70d20b055ae5cb2cfb7c01b80550e59b3634e6ed0a7ad8b40e5e4826bbcff144",
+      "title": "Osculatory Depth and Contact Loci of Multiqubit States",
+      "publisher": "Cornell University arXiv",
+      "author": "Charlie Petitjean, Fr\\'ed\\'eric Holweck",
+      "source_url": "https://arxiv.org/abs/2612.31066",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6f66d55c4be69baef16c1b77d8c4ae444b1a2721dbe54338e83ee5df2e22ce84",
+      "title": "Google.org and Google Quantum AI Award 16 Academic Projects Targeting Early Fault-Tolerant Algorithms and QPU Security",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/google-org-and-google-quantum-ai-award-16-academic-projects-targeting-early-fault-tolerant-algorithms-and-qpu-security",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 05:44:33 +0000",
+      "category": "quantum_ai",
+      "tags": [
+        "error_correction",
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6daf76ef6b83ff571277563dbedf992549aba3170f182501a9f998ece9a17053",
+      "title": "Seoul Plans 14.3 Billion Won Investment in Quantum Industry for 2027",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 10:38:53 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6d9e1baf1d6c1332ed250871797ddff95d379dee323f6b8bcdef74603f51bc9b",
+      "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
+      "publisher": "Cornell University arXiv",
+      "author": "Sacha Bernheim, Bart van der Vecht, Davide Ferrari, Diego Rivera, Stephanie Wehner",
+      "source_url": "https://arxiv.org/abs/2612.30850",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6c4addae5862892432c8e39970e71ca2186a75cbae9572f78534dc805a8cea5b",
+      "title": "Logarithm Laws for Discrete-Time Quantum Walks",
+      "publisher": "Cornell University arXiv",
+      "author": "Zengjing Chen, Hao Jiang",
+      "source_url": "https://arxiv.org/abs/2612.30755",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6bf53e064ed1443d037f84533b186bc57f2619fe556b09f8013f283088532aae",
+      "title": "Homomorphic Federated Learning of Quantum Neural Networks in the Unit-Quaternion Representation",
+      "publisher": "Cornell University arXiv",
+      "author": "Marcel Mordarski, Nathan Mani, Arshad Patel, William Knottenbelt, Roberto Bondesan",
+      "source_url": "https://arxiv.org/abs/2609.30581",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6be592cba90516a2b41b2b16bc15e5fbe48e0dda5602bb3831eee7cbd92b6296",
+      "title": "Continuum field theory of matchgate tensor network ensembles",
+      "publisher": "Cornell University arXiv",
+      "author": "Maksimilian Usoltcev, Carolin Wille, Jens Eisert, Alexander Altland",
+      "source_url": "https://arxiv.org/abs/2603.06202",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6b878926e16206548fa341c3b23e688a6f1db9f5574c5d7e43d4fe9024a5e1b9",
+      "title": "Benchmarking and improving decoder confidence for quantum LDPC codes",
+      "publisher": "Cornell University arXiv",
+      "author": "Takumi Akiyama, Keisuke Fujii",
+      "source_url": "https://arxiv.org/abs/2612.31036",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6b4b1355d392795cb21b5f8e65830eb01bdf2e5df0f12a0743bb2c38231f2a6c",
+      "title": "Co-Designed Adaptive Quantum State Preparation Protocols",
+      "publisher": "Cornell University arXiv",
+      "author": "Mafalda Ram\\^oa, Luis Paulo Santos, Nicholas J. Mayhall, Edwin Barnes, Sophia E. Economou",
+      "source_url": "https://arxiv.org/abs/2601.20681",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "69a1391399d98f95f5dba15cc26e7ba3297912ba4b977e804ce0c0f4b6bc4112",
+      "title": "Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature",
+      "publisher": "Cornell University arXiv",
+      "author": "Yuanji Sheng, Kenan Tian, Dingjiang Long, Yuxuan Yao, Ruoyu Ding, Lei Wang, Peiran Yin, Pu Huang",
+      "source_url": "https://arxiv.org/abs/2612.30704",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "66bd2e74073df0ccd1f76534d40496f04520b27f4a2d4a9018570ee6ac0cc470",
+      "title": "Gravimetry from a moving platform using a strapdown cold-atom interferometer",
+      "publisher": "Cornell University arXiv",
+      "author": "Yannick Bidel, Alexandre Mainos, Sarah Darmon, C\\'edric Blanchard, Nassim Zahzam, Alexandre Bresson, Alexis Bonnin, Sylvain Schwartz, Malo Cadoret, Benoit Kaczmarczuk, Quentin Beaufils, Franck Pereira dos Santos, Laura Faure, C\\'edric Majek, Thibaut ",
+      "source_url": "https://arxiv.org/abs/2612.30802",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "651e9417797659f7a764fa32c2bf6fc125c6c862f23fd1f61c3c2a9eb0103974",
+      "title": "The double category of quantum functions and relations",
+      "publisher": "Cornell University arXiv",
+      "author": "Adina Goldberg",
+      "source_url": "https://arxiv.org/abs/2612.31076",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "63fa273f2279927d8f2339401c81e20cceca82841d2c0768e63bce8c8ef1f4e9",
+      "title": "Generalized analysis of Trotter extrapolation",
+      "publisher": "Cornell University arXiv",
+      "author": "Samson Wang, James D. Watson",
+      "source_url": "https://arxiv.org/abs/2612.29705",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "63b229c49327c7cee7450e89135102d077cc30258da3abb46e3eb7d1d7ab17b6",
+      "title": "Classical and quantum electromagnetic momentum in anisotropic optical waveguides",
+      "publisher": "Cornell University arXiv",
+      "author": "Denis Kopylov, Manfred Hammer",
+      "source_url": "https://arxiv.org/abs/2512.16495",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6345c8e75f102c5af7cbba2572dc35586acd1376c1dd2aa0cce888cc9a2a1509",
+      "title": "Hardware-Aware Performance Characterization of Small Dense Lindblad Propagation for Near-Term Quantum Control",
+      "publisher": "Cornell University arXiv",
+      "author": "Rylan Malarchick",
+      "source_url": "https://arxiv.org/abs/2603.18052",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "62d5fe3f080ac70aced4e85bc812a5ad031eb80e1abb60ddb56a05001aa93f32",
+      "title": "Witnessing Polarization Entanglement of Annihilation Photons via Compton Scattering",
+      "publisher": "Cornell University arXiv",
+      "author": "Tobias C. Sutter, Wojciech Krzemie\\'n, Beatrix C. Hiesmayr",
+      "source_url": "https://arxiv.org/abs/2611.09738",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "61e9d04d73084b282d62cc9a6b78cdba879d2985aa825a4e8b6a17cd81941e10",
+      "title": "Broadcasting Quantum Information with Dicke Entanglement",
+      "publisher": "Cornell University arXiv",
+      "author": "Bowen Wang, Xiangjing Liu, Jiacheng Sun, Hongyu Yang, Wanping Zhou, Yunlong Xiao, Dian Wu, Jian Wu",
+      "source_url": "https://arxiv.org/abs/2612.30654",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5f411397b4dbd9418a9fbb22bb3f5a6c70b3301502dddd94339508b09c8d58bb",
+      "title": "Emulation of Optically Interconnected Quantum Data Centers Topologies for Cost-Fidelity Benchmarking",
+      "publisher": "Cornell University arXiv",
+      "author": "Seyed Navid Elyasi, Seyed Morteza Ahmadian, Rui Lin, Paolo Monti",
+      "source_url": "https://arxiv.org/abs/2605.22267",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5d5bc58b1ac6c63ae857b59b66eef5ce00a49abf1d1b5a7d56df52b60d788573",
+      "title": "Transition from Collective to Local Radial Motional Modes in a Tapered Paul Trap",
+      "publisher": "Cornell University arXiv",
+      "author": "Manika Bhardwaj, Moritz G\\\"ob, Bogomila S. Nikolova, Bernd Bauerhenne, Peter A. Ivanov, Kilian Singer",
+      "source_url": "https://arxiv.org/abs/2605.25125",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5c83ed09994c7440fa8a918bcd853c437cb606ae1e40e16d32f8d4c239dcc22e",
+      "title": "Measuring Control-Plane Openness in Near-Term Quantum Computing: A Rubric, Its Validation, and an Application to Thirteen Vendor Stacks",
+      "publisher": "Cornell University arXiv",
+      "author": "Rylan Malarchick",
+      "source_url": "https://arxiv.org/abs/2605.15233",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5bcb438e51fc3fd4c7c44796c48bd7f3800d550663dc37e7f8527f276aaadafb",
+      "title": "Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding",
+      "publisher": "Cornell University arXiv",
+      "author": "Enrico Trombetti, Beatrice Donelli, Stefano Gherardini",
+      "source_url": "https://arxiv.org/abs/2612.31149",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5bb9d6b82446b05efa85e9d067116a8b174e10c7391598a890377c5212dfab8c",
+      "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
+      "publisher": "Cornell University arXiv",
+      "author": "Dominic P. Goronzy, Mitchell J. Walker, Peter G. Lim, Andr\\'e Valli\\`eres, David A. Garcia-Wetten, Carlos G. Torres-Castanedo, Celeo D. Matute Diaz, Anthony McFadden, Paul Masih Das, Nikolay Zhelev, Michael J. Bedzyk, Jens Koch, Vinayak P. Dravid, Ma",
+      "source_url": "https://arxiv.org/abs/2612.31282",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics",
+        "superconducting"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5a48b049e5ce294c9465d2804d5b48c102eef273c1c453644c7195b77b5eeea7",
+      "title": "First-order dissolution of quartet condensation by Pauli blocking at finite temperature",
+      "publisher": "Cornell University arXiv",
+      "author": "Yixin Guo",
+      "source_url": "https://arxiv.org/abs/2612.30412",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5a4028870dcc2ea6ec91f3a7fbb0cbfa0e887240dfcb4a1b7cb9d7a3fb15d209",
+      "title": "When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation",
+      "publisher": "Cornell University arXiv",
+      "author": "Gautami Sanjay Naik, Krishna Bhatia, Aswath Babu",
+      "source_url": "https://arxiv.org/abs/2612.30698",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "591eb3e35626b0a858377f9975c51e273bf6bd99fa87e4818589c8b5f973c717",
+      "title": "Tractable coupled cluster states in $d=\\infty$ with prescribed momentum distribution",
+      "publisher": "Cornell University arXiv",
+      "author": "Izak Snyman, Serge Florens",
+      "source_url": "https://arxiv.org/abs/2610.41976",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "539a2aa4ceb4ed1ce1109582db94daeac4dc88c0409ec35c18e4cf4ec12982f2",
+      "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+      "publisher": "Cornell University arXiv",
+      "author": "Maciej Wi\\'sniewski, Artur Czerwinski",
+      "source_url": "https://arxiv.org/abs/2612.29498",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "post_quantum_crypto",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "52cc545e512f5dddff4dd97eab6213b2539e84001463b3a91d3643439a517baa",
+      "title": "Quantum Networks beyond Graph States",
+      "publisher": "Cornell University arXiv",
+      "author": "Alexander Pirker",
+      "source_url": "https://arxiv.org/abs/2612.31034",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "520360b2ea2cafa5e332a2b706f62ad03e77dc7d79fd517f231c941689eef8ac",
+      "title": "Matrix Product Operator Constructions for Gauge Theories in the Thermodynamic Limit",
+      "publisher": "Cornell University arXiv",
+      "author": "Nicholas Godfrey, Ian P. McCulloch",
+      "source_url": "https://arxiv.org/abs/2508.14145",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "514d46409921f616097da6d5eddfd7b88b4b2bf17bd465102a28e939443d14f8",
+      "title": "Variational Certification of Randomness in Quantum Networks",
+      "publisher": "Cornell University arXiv",
+      "author": "Diogo Duarte, Alberto Palhares, Tailan S. Sarubi, Jonatan Bohr Brask, Jo\\~ao Medeiros de Ara\\'ujo, Rafael Chaves",
+      "source_url": "https://arxiv.org/abs/2612.30662",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "508de6742c85e10098498897970d53eba65abb2516ba60ed2dbea00b6a48f7bf",
+      "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
+      "publisher": "Cornell University arXiv",
+      "author": "Miguel Alvarado, D. Michel Pino, Maria Jos\\'e Calder\\'on, Rub\\'en Seoane Souto, Ram\\'on Aguado",
+      "source_url": "https://arxiv.org/abs/2612.29250",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4f869ac557bca10cbd2e49b5f65d20cc546343a1e8c076a294bfd6840fb8b3c7",
+      "title": "Design-Time Conformance Checking for Pulse-Level Quantum Control",
+      "publisher": "Cornell University arXiv",
+      "author": "Rylan Malarchick",
+      "source_url": "https://arxiv.org/abs/2610.10427",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4f030305071b5f05f92a80f385984cba2759e51ff13567d10f7bfc147c87ce46",
+      "title": "Mixed-state quantum topological order without topological entanglement",
+      "publisher": "Cornell University arXiv",
+      "author": "Mircea Bejan, Curt von Keyserlingk",
+      "source_url": "https://arxiv.org/abs/2612.29500",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4e65d393d7006a3a340ce63d0a6c8c5fc7e5f107a82ae579bacab0331347c843",
+      "title": "Two-flavor neutrino oscillations in space-fractional quantum mechanics",
+      "publisher": "Cornell University arXiv",
+      "author": "Mohammad Umar, Paulo Vargas Moniz",
+      "source_url": "https://arxiv.org/abs/2612.30345",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4e02fdc6e3937d1ff6aa25ad4d541cbfb962bd7532c9058c4391ee03cd358868",
+      "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
+      "publisher": "Cornell University arXiv",
+      "author": "Kilian Seibold, Sayak Ray",
+      "source_url": "https://arxiv.org/abs/2612.31354",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4ddbaeaac43fd0756c43897e0a0e88f9c373eff9a83c042969f256000efdbec5",
+      "title": "When do different routes agree? A multiscale invariant of noisy directed networks",
+      "publisher": "Cornell University arXiv",
+      "author": "Kaiyue He, Guo-Wei Wei",
+      "source_url": "https://arxiv.org/abs/2612.30993",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4db2492058d687d3990998234adbd231ac4801375922ca2944bf37b030a71712",
+      "title": "Non-ideal quantum reference frames can provide more information than ideal ones",
+      "publisher": "Cornell University arXiv",
+      "author": "Apostolos Giovanakis, S\\'ebastien Christophe Garmier, Anne-Catherine de la Hamette",
+      "source_url": "https://arxiv.org/abs/2612.29554",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4b502b21620f2c93f58fbccff664c1212f502b3c08cff26883b32fc114aa8df3",
+      "title": "Niobium Titanium Nitride as a High Tensile Stress Material for Nanomechanics",
+      "publisher": "Cornell University arXiv",
+      "author": "Korbinian Rubenbauer, Burak E. B\\\"ulb\\\"uloglu, Thomas Luschmann, Manuel M\\\"uller, Stephan Gepr\\\"ags, Witlef Wieczorek, Eva M. Weig, Matthias Althammer, Hans Huebl",
+      "source_url": "https://arxiv.org/abs/2608.07127",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "49b4d19e727fdf161d296f48e8b42d37aff64ade4e4707fe8371e74fb83b0d66",
+      "title": "Bargmann Scenarios",
+      "publisher": "Cornell University arXiv",
+      "author": "Rafael Wagner",
+      "source_url": "https://arxiv.org/abs/2604.18833",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "48ee902a58e4bb683b75dfd697146bf11dfc549eb9fd0d61556564bf71560eb4",
+      "title": "Multipartite Separability Criteria and Genuine Multipartite Entanglement Certification from SU(N) Uncertainty Relations",
+      "publisher": "Cornell University arXiv",
+      "author": "G. Tartaglione, G. Zanfardino, F. Illuminati",
+      "source_url": "https://arxiv.org/abs/2603.17844",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "46cb8b52625a2f4dbd05be8eb56ba1e1d4323b854e59270824be615a57dc5cf2",
+      "title": "Effect of Cross-Spectral Correlations on Qubit Dynamics: Coherence Revival and Relaxation Modulation",
+      "publisher": "Cornell University arXiv",
+      "author": "Siddhartha Dutta, Sujay Mondal, Abhijit Bandyopadhyay",
+      "source_url": "https://arxiv.org/abs/2608.04672",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45f6868b4aae69c89fc5549e0bb39bf3a6d72c10ccecc7da4a74593e4763f330",
+      "title": "Boundary and gate dependence of the dephasing response in kicked Ising circuits",
+      "publisher": "Cornell University arXiv",
+      "author": "Longhui Shen, Fangzhou Jin",
+      "source_url": "https://arxiv.org/abs/2612.31086",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45e3825e8cca2ba4b31eb0ef1a370cfba9e38daec877a583c103a049c6b39407",
+      "title": "Self-testing all pure entangled states in a standard Bell experiment",
+      "publisher": "Cornell University arXiv",
+      "author": "Yunguang Han, Xingyuan Bu",
+      "source_url": "https://arxiv.org/abs/2612.30464",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45d572047bff0f74e18a690e6813ac48ebc9d105f65b38d086389d27b4316350",
+      "title": "Computational complexity of sample-based quantum diagonalization",
+      "publisher": "Cornell University arXiv",
+      "author": "Joel Rajakumar, Su-un Lee, Riccardo Molteni, Leo Zhou, Javier Robledo-Moreno, Kunal Sharma, Will Kirby, Abhinav Deshpande",
+      "source_url": "https://arxiv.org/abs/2612.31330",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45b35a405a97adbc9390836e7988f9871750bc8ebc3b740fab55adc6e30410b9",
+      "title": "Stiefel--Whitney Parents of Anomalous Floquet Phases",
+      "publisher": "Cornell University arXiv",
+      "author": "Volker Karle",
+      "source_url": "https://arxiv.org/abs/2612.30141",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "43484be4f1a62bf50a544e9dcac81141a517284ba2def1a7f378aeca3125a9d6",
+      "title": "Sharp Passive Broadband Limits for Multiresonator Quantum Memories",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2607.10704",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4080c43fd7f69a9081c16300bbae7b2b04eed776bac7420c0e847014de8898d5",
+      "title": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
+      "publisher": "Cornell University arXiv",
+      "author": "Elias X. Huber, Becca Verghese, Matthieu Croci, Michael Kasper, Marco Tomamichel, Ernest Y. -Z. Tan, Ian George",
+      "source_url": "https://arxiv.org/abs/2612.30233",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3e56261ddd21560c6d50a3da3286754935a1b45fb47ab939e7829fdc1344c79f",
+      "title": "Jet tagging with a single qubit",
+      "publisher": "Cornell University arXiv",
+      "author": "Yvonne Peters, Ethan Simpson, Zihan Zhang",
+      "source_url": "https://arxiv.org/abs/2612.29617",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3e3b0051997d8736c2b7df8cf5d0fcca3307994ec7fc9fe47e8ed9fa39fb83cc",
+      "title": "Quantum master equations for excitation energy transfer: the bath-state ansatz approach",
+      "publisher": "Cornell University arXiv",
+      "author": "Matteo Bruschi, Tom\\'a\\v{s} Man\\v{c}al",
+      "source_url": "https://arxiv.org/abs/2612.30521",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3d6ec576320f1bd583758b9d5d8af4f53af24cfcd19e65e103c4f5c36958a824",
+      "title": "Algebraic approach to decoherence: why boundary terms are harmless",
+      "publisher": "Cornell University arXiv",
+      "author": "Jules Mas, Lucas Pinol, Vincent Vennin",
+      "source_url": "https://arxiv.org/abs/2612.31186",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3cdc7734bd5b993f4e313611a5f07ae2144730fa8ad220037a384709a5bdd878",
+      "title": "All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control",
+      "publisher": "Cornell University arXiv",
+      "author": "Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta, Daniele De Bernardis, Mos\\`e Guerini, Rossella Balice, Aldo Tarascio, Vittorio Giovannetti, Marco Polini, Francesco Caravelli, Daniel Szombati",
+      "source_url": "https://arxiv.org/abs/2612.31012",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics",
+        "superconducting"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3c18fe595913b8ba3b6b90348e3a03e71fed09c3b23876d2807724821a65f9d8",
+      "title": "An exponential gap in fixed-block estimates of quantum capacity",
+      "publisher": "Cornell University arXiv",
+      "author": "Yuyao Jian",
+      "source_url": "https://arxiv.org/abs/2612.31349",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3bafa20615ee0ae98a32879872a495334e63fef341d06d14f78756079b5e543b",
+      "title": "Ground-State Energy Splitting in the Renormalized Quantum Rabi Model: Lifting of Spontaneous Supersymmetry Breaking",
+      "publisher": "Cornell University arXiv",
+      "author": "Masao Hirokawa",
+      "source_url": "https://arxiv.org/abs/2605.23413",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "399ec47f56fa254fdb265d80b18597099e2da56991c5fc1f3b8d2a086df32e59",
+      "title": "Ergodic in Fock Space, Frozen in Real Space: NEE phase in a Disorder-Free Model",
+      "publisher": "Cornell University arXiv",
+      "author": "Manish Kumar, Vatsana Tiwari, Ivan M. Khaymovich, Auditya Sharma",
+      "source_url": "https://arxiv.org/abs/2612.29530",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "38bcbe9e98e404efa85b2dedd3fe81c46ea9bc45c42d72c96f54d09fca66bd90",
+      "title": "Squeezed Gravitons as a probe of Quantum Gravity",
+      "publisher": "Cornell University arXiv",
+      "author": "Panagiotis Dorlis, Nick E. Mavromatos, Sarben Sarkar",
+      "source_url": "https://arxiv.org/abs/2612.28593",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "385d82ad25b5ff5b92ba75e0a938738c8ef595bf30e2cc0ced7f0c643e8a7e28",
+      "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
+      "publisher": "Cornell University arXiv",
+      "author": "Edoardo Alessandroni, Annarita Scocco, Tobias Haug",
+      "source_url": "https://arxiv.org/abs/2612.29507",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "36261413e3e9e4796d21de379fd11b9c6c32e219fd154dc125a9369194e196af",
+      "title": "The Predicate-Based Formulation for Large-Scale Discrete Quadratic Optimization",
+      "publisher": "Cornell University arXiv",
+      "author": "Hirotaka Irie, Satoshi Suzuki, Tetsuro Sakamoto, Yasutaka Kuriya, Takuma Usui, Takeshi Shimada, Takuto Kawai, Ananthajit Ajaya Kumar, Ryunosuke Hamada, Akira Miki, Daisuke Hatano, Kosuke Suzuki",
+      "source_url": "https://arxiv.org/abs/2612.29474",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "35edcda17412cc8abcac6b2423e5afc25b948fa7c3fb53ba79b976de919da856",
+      "title": "Asymmetric photon subtracted states and their relevance for quantum enhanced absorption estimation",
+      "publisher": "Cornell University arXiv",
+      "author": "Nigam Samantaray",
+      "source_url": "https://arxiv.org/abs/2110.01124",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "34177383b775c393e7c4e74d497e043c23485743126b06680098a22b8d9ade24",
+      "title": "2026’s 10 Most Popular Quantum Tech Stories on TQI",
+      "publisher": "Resonance",
+      "author": "Matt Swayne",
+      "source_url": "https://thequantuminsider.com/2026/12/21/2026s-10-most-popular-quantum-tech-stories-on-tqi",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 11:52:46 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2da00565dd13233e70e588c125a1a5ff49a5277ff68b86c4a8b6c68c6c1ff7cd",
+      "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
+      "publisher": "Cornell University arXiv",
+      "author": "Federico Vismarra, Antonio Pic\\'on, Sebastian Mai, Marc Alias-Rodriguez, David Cesar, Leticia Gonz\\'alez, Hans Jakob W\\\"orner, James P. Cryan",
+      "source_url": "https://arxiv.org/abs/2612.30509",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2d2e0671e9ea5e52c35532f6b9e12d4b8b7e34d2a1ba4b31280e3137c9cfc8b0",
+      "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
+      "publisher": "Cornell University arXiv",
+      "author": "Kourosh Mirsohi",
+      "source_url": "https://arxiv.org/abs/2612.30513",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2a67f42c43e8ceedb1d9536ae11f5f35e9b3ef9ceb900ccb14823d44de4fef0a",
+      "title": "Parallel Composition of Quantum Differential Privacy: The Role of Measurement Restrictions",
+      "publisher": "Cornell University arXiv",
+      "author": "Ji Guan, Yecheng Qin",
+      "source_url": "https://arxiv.org/abs/2612.30440",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2a5d77a8684f68873f9edde4af064062734b69d1218b83ee182904c46f95c134",
+      "title": "Fiber-optic power limiter device based on carbon nanotubes",
+      "publisher": "Cornell University arXiv",
+      "author": "Ekaterina Borisova, Anastasiya Ponosova, Natalia Arutyunyan, Alexey Shilko, Elena Obraztsova, Boris Galagan, Vadim Makarov",
+      "source_url": "https://arxiv.org/abs/2510.09301",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2a3b4ef5c9e08959c89b3e4c2a0d77a89d51b5c6891574ac6cd674fda54c2153",
+      "title": "Optimal Temporal Hiding in Correlated Quantum Reference-Frame Processes",
+      "publisher": "Cornell University arXiv",
+      "author": "Maxim V. Churilov",
+      "source_url": "https://arxiv.org/abs/2609.18948",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "29720f7a85e0739efc74f8301f837aca31e74b6bc858a880eb4d84ca2b3f000b",
+      "title": "Two-fluid hydrodynamics with fermionic quasiparticles in a superfluid Fermi gas",
+      "publisher": "Cornell University arXiv",
+      "author": "Pierre-Louis Taillat, Hadrien Kurkjian",
+      "source_url": "https://arxiv.org/abs/2612.30425",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2762f72bbf5094623ebc0e090b74bd80e69250199d1ea546f139a3f2f8603998",
+      "title": "Self-testing all two-qubit Pauli observables from fully nonlocal correlations, with applications to randomness and entanglement certification",
+      "publisher": "Cornell University arXiv",
+      "author": "Barnik Bhaumik, Abhijith S, Anil Shaji, Debashis Saha",
+      "source_url": "https://arxiv.org/abs/2612.30208",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "273938aaf496f93bbc46bdcfb19288851624e0f55dd6fc9616deb9345204f9c0",
+      "title": "Search for a gapped $\\mathbb{Z}_2$ spin liquid at the stripe-to-spiral transition of the triangular-lattice $J_1$-$J_2$ Heisenberg antiferromagnet",
+      "publisher": "Cornell University arXiv",
+      "author": "Philipp Schmoll, Jan Naumann, Roberto Losada, Jens Eisert, Yasir Iqbal",
+      "source_url": "https://arxiv.org/abs/2612.29354",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "262dc80b70f582a282e7d226bf07cc4165151957d8c1fc813c5162b3f6b42d47",
+      "title": "Accelerated quantum Zeno dragging for ground state preparation of frustration-free Hamiltonians",
+      "publisher": "Cornell University arXiv",
+      "author": "Artem Mamichev, Thilo Scharnhorst, Yipei Zhang, Tathagata Karmakar, Alain Sarlette, Birgitta Whaley",
+      "source_url": "https://arxiv.org/abs/2612.30469",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics",
+        "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "25bb24577c8d269a01e4c95765eff5506ff9c98cc00d2ba43069912eab7159a4",
+      "title": "Qubit-Efficient Continuous Optimization with Pauli Correlation Encoding: No Free Lunch for Qubit Compression",
+      "publisher": "Cornell University arXiv",
+      "author": "Jacobo Pad\\'in-Mart\\'inez",
+      "source_url": "https://arxiv.org/abs/2612.30961",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "243203329c1d4c899810b6e2e67040f99d9d87c39919f55122abbeece367c784",
+      "title": "An End-to-End Cost Model and Evidence Framework for Quantum Advantage",
+      "publisher": "Cornell University arXiv",
+      "author": "Pablo Herrero G\\'omez, Antonio Jimeno Morenilla, Francisco Pujol-L\\'opez, Higinio Mora",
+      "source_url": "https://arxiv.org/abs/2612.30462",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "242c7f17097717317406ababb18bc85ab4afe0d6227087653b1146f81304a596",
+      "title": "A hybrid learning agent for episodic learning tasks with unknown target distance",
+      "publisher": "Cornell University arXiv",
+      "author": "Oliver Sefrin, Sabine W\\\"olk",
+      "source_url": "https://arxiv.org/abs/2412.13686",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2427ec500df52eb7ddd2711fff401267514eefe43114b0490cb2c5394cafeca0",
+      "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
+      "publisher": "Cornell University arXiv",
+      "author": "Le Chang, Kevin Ye, Junyi Liu, Xiaodi Wu, Mingsheng Ying, Runzhou Tao",
+      "source_url": "https://arxiv.org/abs/2612.30042",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "238464083271f96c440f19e8493689ab5ef24149e781b14ada556931fd4f7603",
+      "title": "Theory of Steady States for Lindblad Equations beyond Time-Independence: Classification, Uniqueness and Symmetry",
+      "publisher": "Cornell University arXiv",
+      "author": "Hironobu Yoshida, Ryusuke Hamazaki",
+      "source_url": "https://arxiv.org/abs/2602.13095",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "232c35375434166f929839529b0a6c0cc149d7c3ada57dbd383d246906c0ca76",
+      "title": "Optimal multiparty quantum data hiding",
+      "publisher": "Cornell University arXiv",
+      "author": "Donghoon Ha, Jeong San Kim",
+      "source_url": "https://arxiv.org/abs/2612.30553",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "231e10afdf9ee0ef4d454b4cfe675770149a8c0fdf11e3f83d7408471de16afe",
+      "title": "Zeta annihilation operator on phase space and the Riemann zeros",
+      "publisher": "Cornell University arXiv",
+      "author": "Dorje C. Brody",
+      "source_url": "https://arxiv.org/abs/2612.31091",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "22a3b78bdb3cc7cd9477b730a7b1d58f885c2fc58189545738a10c8503c1a112",
+      "title": "Long-Time Spectral Signatures of Dissipative Quantum Chaos",
+      "publisher": "Cornell University arXiv",
+      "author": "Kohei Kawabata, Keiji Saito",
+      "source_url": "https://arxiv.org/abs/2612.30504",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2220a0f210af4aad4ff4178be485ef711bc98684f10691a98b17424d4e670310",
+      "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
+      "publisher": "Cornell University arXiv",
+      "author": "Koray Aydo\\u{g}an, Fiona J. Burnell, Kade Head-Marsden, Anthony W. Schlimgen",
+      "source_url": "https://arxiv.org/abs/2612.29668",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "209107f38e868652f3b1e100ac5cebfc3fe45e8f423a8fca3316584e4fd66c5f",
+      "title": "Robust Quantum Communication with Energy-Time Entanglement",
+      "publisher": "Cornell University arXiv",
+      "author": "Markus Leipe, Manasa Vannadil Surendran, Nicolas Tangarife Villamizar, Yugant Hadiyal, Sebastiano Cocchi, Carlos Sevilla-Guti\\'errez, Karin Burger, Carlos Andres Melo Luna, Meritxell Cabrejo-Ponce, Fabian Steinlechner",
+      "source_url": "https://arxiv.org/abs/2612.29768",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1f4d24e7c1d48540eab7f9f17709aff1263db44f31120c532671114a2428f802",
+      "title": "Randomized Benchmarking as Environmental Memory Spectroscopy",
+      "publisher": "Cornell University arXiv",
+      "author": "John F. Kam, Abhinash Kumar Roy, Varun Srivastava, Alexei Gilchrist, Kavan Modi",
+      "source_url": "https://arxiv.org/abs/2612.30554",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1ceec78b6bea5e4e7b72541d6f9a7d4187e26e671b02d89738ee8b88f6323ddf",
+      "title": "Superfluorescence emission in a YPO$_4$:Er$^{3+}$ single crystal at a telecommunication wavelength",
+      "publisher": "Cornell University arXiv",
+      "author": "K. I. Gerasimov, M. M. Minnegaliev, I. V. Brekotkin, S. A. Moiseev, M. N. Popova, M. C. Chou",
+      "source_url": "https://arxiv.org/abs/2612.30733",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1ad09c21bd51b93b3c88d4ddabbc8379ba697b9049228fda741caf4c08582e27",
+      "title": "Practical Quantum Error Correction Decoding with Neutral-Atom Loss",
+      "publisher": "Cornell University arXiv",
+      "author": "Ryan Liu, Zachary Mann, Lucas Tecot, Muzhou Ma, Cho-Jui Hsieh, Hsin-Yuan Huang, Aditya Bhardwaj",
+      "source_url": "https://arxiv.org/abs/2612.30843",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "error_correction",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "195f67be1304b3ad7f2d6347b92dc601f3cc0d3d3efbff9251ef04a45b71c5cc",
+      "title": "Moment-constrained certification of bosonic superposition states",
+      "publisher": "Cornell University arXiv",
+      "author": "\\v{S}imon Br\\\"auer, Jan Provaz\\'ik, Michal Matul\\'ik, Petr Marek, Jarom\\'ir Fiur\\'a\\v{s}ek",
+      "source_url": "https://arxiv.org/abs/2612.30100",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "195d35aa2f7c2191aa5488626c6811681d719d8f7c2933ba57683126632e8d3a",
+      "title": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
+      "publisher": "Cornell University arXiv",
+      "author": "Subhadip Rana, Arinjay Bhowmick, Abhipsa Paul, Mrinal Kanti Mandal",
+      "source_url": "https://arxiv.org/abs/2612.29908",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_ai",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "19153511f15af1d7a4ddd32b06cc3da34ac068d05de297d2a2a46035fb595b09",
+      "title": "Path integral control in the complex plane",
+      "publisher": "Cornell University arXiv",
+      "author": "Aar\\'on Villanueva",
+      "source_url": "https://arxiv.org/abs/2610.34483",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1897cff646e119170b8b602dd02fe8e4fa527df5fd57f9d080c48573cab5c17c",
+      "title": "Exact Catalysts Preserve Residual Symmetries",
+      "publisher": "Cornell University arXiv",
+      "author": "Shixuan Lai, Da-Jian Zhang",
+      "source_url": "https://arxiv.org/abs/2612.29838",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1867ed4e2bc7e36eeba5d1a0db7b44a35ef9767bd82153521569564c8de515a0",
+      "title": "Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics",
+      "publisher": "Cornell University arXiv",
+      "author": "Tatsuya Yamanouchi, Fuga Ishii, Naoto Shiraishi",
+      "source_url": "https://arxiv.org/abs/2612.30030",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1714ebfcf492a6c005b9abcbbd3c02f93ec7bde4d9fa787af4f0935d6b88810e",
+      "title": "Approximate unitary equivalence of normal states",
+      "publisher": "Cornell University arXiv",
+      "author": "Roberto Longo, Lauritz van Luijk, Alexander Stottmeister, Henrik Wilming",
+      "source_url": "https://arxiv.org/abs/2612.30990",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "165fcfa129970f9c70478322fe6b26a323b40b080158627a9bb714d66e8782a7",
+      "title": "A comprehensive quantum information module for Qibo",
+      "publisher": "Cornell University arXiv",
+      "author": "Renato M. S. Farias, Andrea Papaluca, Alejandro Sopena, Andr\\'e J. Ferreira-Martins, Yelyzaveta Kolesnyk, Raghavendra D. Peddinti, Ingo Roth, Thais L. Silva, Leandro Aolita, Stefano Carrazza",
+      "source_url": "https://arxiv.org/abs/2612.29517",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "15fed1eb76553bfa4ad3db88ff4d90c01581e384b9278a4b1d343e4176dcce1b",
+      "title": "A scaling law for logical gate error in color codes",
+      "publisher": "Cornell University arXiv",
+      "author": "Ziqing Guo, Ziwen Pan, Jan Balewski",
+      "source_url": "https://arxiv.org/abs/2612.29986",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "154f565ba44094633d5b0daa7cee7c919b7851136f3e727586fd20ccd30c8bf6",
+      "title": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
+      "publisher": "Cornell University arXiv",
+      "author": "Jia-Hui Zhang, Jianning Han",
+      "source_url": "https://arxiv.org/abs/2612.29945",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0ff533b931ca6dd889b6a97d0f180d28ef2c3751b1626f2b443fdc5ea34ced54",
+      "title": "Wigner entropy production in Gaussian continuous-variable systems: Geometric decomposition and relaxation time bound",
+      "publisher": "Cornell University arXiv",
+      "author": "Hao Xu, Ziyu Xie, Junjie Liu",
+      "source_url": "https://arxiv.org/abs/2612.30092",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0fe54c449a59d5b9dc8d85422404f60b3068395b79b4c5b77b911098361bd357",
+      "title": "Through Thick and Thin: London, Bauer, and the Challenge from QBism",
+      "publisher": "Cornell University arXiv",
+      "author": "William Malone, Harald A. Wiltsche",
+      "source_url": "https://arxiv.org/abs/2612.30983",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0f3bf8800e3dcfedf113bd2e8d394275f9c60bd53b87269d599bdb6acd29f119",
+      "title": "A characterization of quantum logics admitting simultaneous extensions of states",
+      "publisher": "Cornell University arXiv",
+      "author": "Dominika Bure\\v{s}ov\\'a, Jan \\v{S}evic",
+      "source_url": "https://arxiv.org/abs/2612.31200",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0e0d0568a77e6eb6dd6b5ec7bc5d2f40cf5f3e64141f21c0aba4b4b173f11199",
+      "title": "Area-Law Embedding of Volume-Law Chaos in an Ergodic Sea",
+      "publisher": "Cornell University arXiv",
+      "author": "Peng-Fei Zhou, Shi-Ju Ran",
+      "source_url": "https://arxiv.org/abs/2612.29881",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0cca43276c85e2e83b2ca6e17805f0698f5100a71977e217b67b79d3ab520a05",
+      "title": "Systematic Elimination of Sloppiness in Quantum Metrology",
+      "publisher": "Cornell University arXiv",
+      "author": "Simone Cavazzoni, Paolo Bordone, Matteo G. A. Paris, Changhun Oh",
+      "source_url": "https://arxiv.org/abs/2612.30143",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0bc9db44cc5c9d3d6c79b35a7357ad7d798277914c760e2d83c4100185ff4f38",
+      "title": "Split-Quaternionic Geometry of the Bateman Dual Oscillator: Classical Normal Form and Quantum Structure",
+      "publisher": "Cornell University arXiv",
+      "author": "Mathieu Beau",
+      "source_url": "https://arxiv.org/abs/2607.16516",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "09f28775cbf1b4ebd1293c99cef56d31184dc637423e2d55da2a767d0e0a33f9",
+      "title": "Flexible quantum error correction in silicon",
+      "publisher": "Cornell University arXiv",
+      "author": "IBM Silicon Spin Qubit Team, Michael Abraham, Edwin Acuna, Moonmoon Akmal, Carter Andrews, Hussein P. Anton, Katherine M. Beech, Aaron J. Bluestone, Jacob Z. Blumoff, Matthew G. Borselli, Brydon Boyd, Jacob T. Boyer, Peter D. Brewer, Steven L. Brown,",
+      "source_url": "https://arxiv.org/abs/2612.31343",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "error_correction",
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "062b973bb2869a2ead400cb9a88e55047c4bc6cad17f0403632cbb374b873b1f",
+      "title": "Quantum phase estimation with discrete time crystals and quasicrystals",
+      "publisher": "Cornell University arXiv",
+      "author": "Subhajit Podder, Sk Anisur, Sayan Choudhury",
+      "source_url": "https://arxiv.org/abs/2612.30086",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "059a5fafba1683b86ceb1c633160ba94b7ff23bc70e749766d7e794d555486a3",
+      "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
+      "publisher": "Cornell University arXiv",
+      "author": "Ilia A. Luchnikov, Stefano Carrazza, Leandro Aolita",
+      "source_url": "https://arxiv.org/abs/2612.29531",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "04e137329ccdc66158416f1536bb056966e51c53778800ae31788dead4b5938c",
+      "title": "Virtually transparent: a quantum computing framework for tunnelling of the third kind",
+      "publisher": "Cornell University arXiv",
+      "author": "Steven Abel, Michael Spannowsky, Simon Williams",
+      "source_url": "https://arxiv.org/abs/2612.31227",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "04d36ddfc97f429dabe64cf79d40f579c0c2d77e3444ab4a858c8a00230078e8",
+      "title": "Quantum optical photoelectron interferometry",
+      "publisher": "Cornell University arXiv",
+      "author": "Jonathan Dubois, Viviane Cotte, Richard Ta\\\"ieb, Camille L\\'ev\\^eque, J\\'er\\'emie Caillat, Pranshu Dave, Pascal Sali\\`eres, David Bresteau, Charles Bourassin-Bouchet, Anne L'Huillier, David Busto",
+      "source_url": "https://arxiv.org/abs/2606.13447",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "046c8ccfcdfe1b5177302860018eb7f26a0767a5a355a13b9c02f77b38ee3502",
+      "title": "Asymptotic conversion rates in multi-resource theories involving Lie group symmetries",
+      "publisher": "Cornell University arXiv",
+      "author": "Yosuke Mitsuhashi, Hiroyasu Tajima",
+      "source_url": "https://arxiv.org/abs/2612.30382",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "044d808fcbc82edff410087ca72f2e76083a7d31bcf7563a9e2a6a33aefd3c91",
+      "title": "Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/google-quantum-ai-and-google-org-select-seven-projects-and-add-1m-for-fellowships-under-repliqa",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 04:37:53 +0000",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "04250adf7ca2dc69dd43f533e6965ef2a443e8e2a4bdbceda34fec7a69690746",
+      "title": "Spectral Decomposition of the Clifford-Weingarten Calculus with Applications to Quantum Information and Many-Body Physics",
+      "publisher": "Cornell University arXiv",
+      "author": "Beatrice Magni, Xhek Turkeshi",
+      "source_url": "https://arxiv.org/abs/2612.25366",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_mechanics",
+      "tags": [
+        "needs_review",
+        "quantum_mechanics",
+        "quantum_simulation"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "03f84b32f2a4c91219ffe0bef5c688984c3969e253140810e6f6d4e57b608db8",
+      "title": "Primitive Gates for $\\Sigma(36\\times 3)$ on a Heterogeneous Qudit Architecture",
+      "publisher": "Cornell University arXiv",
+      "author": "Denis Bitnaya, Henry Lamm, Edison M. Murairi",
+      "source_url": "https://arxiv.org/abs/2612.31274",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0357ef18b0998333c9300920f6183f15045c97e0a5dc1841201cafa42b536afe",
+      "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
+      "publisher": "Cornell University arXiv",
+      "author": "Yu-Chao Hsu, Kai-Ming Wu, Jiun-Cheng Jiang, Chun-Hua Lin, Yun-Yuan Wang, Tzung-Chi Huang, Tai-Yue Li, Simon See, Kuan-Cheng Chen, Samuel Yen-Chi Chen, En-Jui Kuo, Hsi-Sheng Goan",
+      "source_url": "https://arxiv.org/abs/2612.30188",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "02768db8272c1d63d2c587cc07101e665f287dbaaac1dc7fc61dc4f8c9c0391a",
+      "title": "Quantifying Entanglement Structure via Schmidt Uniformity: A Gini-Based Approach",
+      "publisher": "Cornell University arXiv",
+      "author": "Xue Yang, Yun-Tong Xu, Shao-Ming Fei, Ming-Xing Luo",
+      "source_url": "https://arxiv.org/abs/2612.30566",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0128b50fa79b272cf524d11851cad18e954fed627771daeb50c01e1cf10f705d",
+      "title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+      "publisher": "Resonance",
+      "author": "Mohib Ur Rehman",
+      "source_url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 10:56:32 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "00d72962fff9848ca22d645121a7307521b81babce5659551be142e5f179831c",
+      "title": "Comparing quantum error-correction decoders across software stacks: a replay protocol for surface-code and digitized GKP syndrome streams",
+      "publisher": "Cornell University arXiv",
+      "author": "Dennis Delali Kwesi Wayo, Chinonso Onah, Rodrigo Alves Dias, Leonardo Goliatt, Zaher Mundher Yaseen, Sven Groppe",
+      "source_url": "https://arxiv.org/abs/2607.19446",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
     {
       "item_id": "f50fce82c3ea46574cbcc83b9276a31addeecce1d9f0e7ce493fd7ffb1eb51b1",
       "title": "Quantinuum’s Three Helios Preprints Signal Shift From 2D Benchmarking to 3D Physics and Adaptive Execution",
@@ -739,6 +4569,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "e2479d08075ff0292f1c34fd5a1efec13607a3a054b97c835456f82d0935e142",
+      "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
+      "publisher": "Cornell University arXiv",
+      "author": "Linghui Chen",
+      "source_url": "https://arxiv.org/pdf/2612.30517v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-18T11:06:14Z",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e10deb654307b5c18bfb3508e6d081434263edacfeb0c437a7eab1abfbf96463",
       "title": "Nonlinear Schr\\\"odinger equations: Symmetries, superposition and classicality from a Bohm-Madelung hydrodynamic perspective",
       "publisher": "Cornell University arXiv",
@@ -1269,6 +5117,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "bb80b6bc13f7d4d62af15e694108d2ba27e7fa4402931ce2dea6a9e08faf38d7",
+      "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
+      "publisher": "Cornell University arXiv",
+      "author": "Quoc Chuong Nguyen",
+      "source_url": "https://arxiv.org/pdf/2612.30114v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-18T06:08:31Z",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ba5b5bce238439924a0cc627a6ac4b3cef37bfafc21358d0b013d84349004fdb",
       "title": "Generating one-way computations with flow: flow-preserving rewriting that ignores the interpretation",
       "publisher": "Cornell University arXiv",
@@ -1359,6 +5225,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "b587d79b10f83d17706573165328a24c08691adc948080c5c7f35dca826dcbe2",
+      "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
+      "publisher": "Cornell University arXiv",
+      "author": "Hsi-Sheng Goan",
+      "source_url": "https://arxiv.org/pdf/2612.30188v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-18T07:11:44Z",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b4c36636b11bef6ab2ecf7f382f1b16a7f65261d99d7b7b4ed6462a5861d3de3",
       "title": "On C^*-extreme points and maximal dilations of unital strongly entanglement-breaking maps",
       "publisher": "Cornell University arXiv",
@@ -1422,6 +5307,24 @@
       "publication_date": "2026-12-18",
       "publication_date_precision": "day",
       "publication_date_raw": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b313fcdc5c1eb4ee75b962d682c7a64700f3694f8bd377e5e89c72e255eb1523",
+      "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
+      "publisher": "Cornell University arXiv",
+      "author": "Huan-Hsin Tseng",
+      "source_url": "https://arxiv.org/pdf/2612.30689v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-18T13:11:17Z",
       "category": "quantum_computing",
       "tags": [
         "needs_review",
@@ -2624,6 +6527,24 @@
       "publication_date": "2026-12-18",
       "publication_date_precision": "day",
       "publication_date_raw": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "64b5226266b655a95f1af41bf167fc0c0d518020fefd087d53318d9d25f28f27",
+      "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
+      "publisher": "Cornell University arXiv",
+      "author": "Kourosh Mirsohi",
+      "source_url": "https://arxiv.org/pdf/2612.30513v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-18T11:03:17Z",
       "category": "quantum_physics",
       "tags": [
         "needs_review",
@@ -4185,6 +8106,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "0c805b74ac2c0dc775356cf0a6634fb26962daad501b949ca912742a5a8c944e",
+      "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
+      "publisher": "Cornell University arXiv",
+      "author": "James P. Cryan",
+      "source_url": "https://arxiv.org/pdf/2612.30509v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-18T11:02:01Z",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "0c78dea4f8e1eda69877daee7cf1f30abf0923a9485cbc4c49938610b2a8ed89",
       "title": "Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors",
       "publisher": "Cornell University arXiv",
@@ -4551,6 +8490,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "c891a1689caf11fbadd1bc05171f0c929898f8db4a4422e168bc845432127a7d",
+      "title": "Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory",
+      "publisher": "Cornell University arXiv",
+      "author": "Osama M. Nayfeh",
+      "source_url": "https://arxiv.org/pdf/2612.29639v1",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-17T20:31:02Z",
+      "category": "quantum_ai",
+      "tags": [
+        "needs_review",
+        "quantum_ai"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b4734f819debba4073a0d9ec196e30d56fe272bc5919a2cbd8c3f32df1076455",
       "title": "A century of quantum spin: From probing protons to searching for dark matter",
       "publisher": "Science X Network",
@@ -4769,6 +8726,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "5b371f33f8eb108178d0d68965b23b2b3130daad3586090dee3ad9e15133856b",
+      "title": "Jet tagging with a single qubit",
+      "publisher": "Cornell University arXiv",
+      "author": "Zihan Zhang",
+      "source_url": "https://arxiv.org/pdf/2612.29617v1",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-17T20:15:47Z",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "56a5f181f892acd6b7bd0643f03bc1862ca55bb249ab1511313c769af1c34fdb",
       "title": "Unbiased quantum simulation of time-dependent many-body dynamics",
       "publisher": "Springer Nature",
@@ -4909,6 +8884,25 @@
       "tags": [
         "needs_review",
         "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "05adf184f101ed0a895aa3a8a89316a3b0f5cb7c607feeb09746bb3a92a766aa",
+      "title": "Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement",
+      "publisher": "Cornell University arXiv",
+      "author": "Guihua Zeng",
+      "source_url": "https://arxiv.org/pdf/2612.27779v2",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-17T02:31:01Z",
+      "category": "quantum_ai",
+      "tags": [
+        "entanglement",
+        "needs_review",
+        "quantum_ai"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -7659,6 +11653,26 @@
       "category": "quantum_physics",
       "tags": [
         "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "52701e850b23ac0381a0cf52191e2af72a96d684f1cc5098830affb1c13928f8",
+      "title": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
+      "publisher": "Cornell University arXiv",
+      "author": "Mrinal Kanti Mandal",
+      "source_url": "https://arxiv.org/pdf/2612.29908v1",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-12-16T03:13:16Z",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_ai",
         "quantum_physics"
       ],
       "summary": null,
