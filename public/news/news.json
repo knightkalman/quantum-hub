@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-25T12:15:58Z",
-  "last_successful_collection": "2026-12-25T12:15:53Z",
+  "generated_at": "2026-12-26T11:42:36Z",
+  "last_successful_collection": "2026-12-26T11:42:31Z",
   "collection_status": "partial",
   "sources_succeeded": 6,
   "sources_total": 8,
@@ -19,7 +19,7 @@
       "source_id": "phys_org_quantum",
       "status": "success",
       "fetched": 30,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "quanta_magazine",
@@ -30,20 +30,20 @@
     {
       "source_id": "arxiv_quant_ph",
       "status": "success",
-      "fetched": 160,
-      "new": 146
+      "fetched": 0,
+      "new": 0
     },
     {
       "source_id": "arxiv_quantum_ai",
       "status": "success",
       "fetched": 30,
-      "new": 8
+      "new": 0
     },
     {
       "source_id": "the_quantum_insider",
       "status": "success",
       "fetched": 10,
-      "new": 2
+      "new": 0
     },
     {
       "source_id": "quantum_computing_report",
