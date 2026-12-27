@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-26T11:42:36Z",
-  "last_successful_collection": "2026-12-26T11:42:31Z",
+  "generated_at": "2026-12-27T11:49:37Z",
+  "last_successful_collection": "2026-12-27T11:49:32Z",
   "collection_status": "partial",
   "sources_succeeded": 6,
   "sources_total": 8,
@@ -43,16 +43,109 @@
       "source_id": "the_quantum_insider",
       "status": "success",
       "fetched": 10,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "quantum_computing_report",
       "status": "success",
       "fetched": 10,
-      "new": 0
+      "new": 4
     }
   ],
   "items": [
+    {
+      "item_id": "9cd929027fafaa1ba5047c65072fd6f05d4ef6b0c837b03fed037d322deeed58",
+      "title": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 27 Dec 2026 01:03:31 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing",
+        "superconducting"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4798bf40005d05d7c4051ace59f4c386da84003efd39c1ea760e180c6f235a2e",
+      "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 27 Dec 2026 01:16:24 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45acba68de93c1994aefd56075e77304f5e0ddfd2036c10d6c967deb64416d47",
+      "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 27 Dec 2026 00:16:22 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "post_quantum_crypto",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bb8bfa20fbb31530877608f3d534a53a48478d4c8cc5e3d04015a02444dcfcd0",
+      "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+      "publisher": "Resonance",
+      "author": "Katia Moskvitch",
+      "source_url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 26 Dec 2026 13:04:10 +0000",
+      "category": "quantum_computing",
+      "tags": [
+        "needs_review",
+        "quantum_computing"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0e2fdf705c5ce019e75374e3fb5ade40a04cb7081f5d5c001c8f6c39ee6a19f8",
+      "title": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sat, 26 Dec 2026 23:53:06 +0000",
+      "category": "quantum_physics",
+      "tags": [
+        "needs_review",
+        "photonics",
+        "quantum_physics"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
     {
       "item_id": "fc865b11bd659a9340211de3f8d5f6ab82a9db25147eb124cedb7876d77ba844",
       "title": "Towards Entanglement-Enhanced Atom Interferometry Using Bow-Tie Cavities",
