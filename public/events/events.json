@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-26T11:57:18Z",
-  "last_successful_collection": "2026-12-26T11:57:15Z",
+  "generated_at": "2026-12-27T12:08:10Z",
+  "last_successful_collection": "2026-12-27T12:08:08Z",
   "collection_status": "success",
   "sources_succeeded": 4,
   "sources_total": 4,
@@ -22,8 +22,8 @@
     {
       "source_id": "quantum_computing_report_events",
       "status": "success",
-      "fetched": 0,
-      "new": 0
+      "fetched": 1,
+      "new": 1
     },
     {
       "source_id": "openalex_quantum_conferences",
@@ -338,6 +338,25 @@
         "workshop"
       ],
       "summary": "Focused workshop on quantum machine learning theory, quantum federated learning, reinforcement learning, and quantum-secured 6G AI systems.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45acba68de93c1994aefd56075e77304f5e0ddfd2036c10d6c967deb64416d47",
+      "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
+      "publisher": "Quantum Computing Report",
+      "author": "Mohamed Abdel-Kareem",
+      "source_url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_date_raw": "Sun, 27 Dec 2026 00:16:22 +0000",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "congress",
+        "needs_review"
+      ],
+      "summary": null,
       "evidence_notes": null,
       "review_state": "candidate"
     },
