@@ -16,8 +16,9 @@ const ROOT_OPEN_RE = /^<([a-zA-Z_][\w:.-]*)(?:\s[^>]*)?>/;
 const STRIP_TAIL_COMMENTS_RE = /(?:\s*<!--[\s\S]*?-->)+\s*$/;
 const CDATA_RE = /<!\[CDATA\[([\s\S]*?)\]\]>/g;
 const ATTR_RE = /([a-zA-Z_][\w:.-]*)\s*=\s*(?:"([^"]*)"|'([^']*)')/g;
+// Match paired heavy body tags only (exact tag backreference + skip self-closing tags like <media:content .../>).
 const STRIP_HEAVY_BODIES_RE =
-  /<(?:[a-zA-Z_][\w.-]*:)?(?:description|summary|encoded|content)(?:\s[^>]*)?>[\s\S]*?<\/(?:[a-zA-Z_][\w.-]*:)?(?:description|summary|encoded|content)\s*>/gi;
+  /<((?:[a-zA-Z_][\w.-]*:)?(?:description|summary|encoded|content))(?:\s+(?:[^/>]|\/(?!>))*)?>[\s\S]*?<\/\1\s*>/gi;
 
 const ITEM_BLOCK_RE =
   /<(?:[a-zA-Z_][\w.-]*:)?item(\s[^>]*)?>([\s\S]*?)<\/(?:[a-zA-Z_][\w.-]*:)?item\s*>/gi;

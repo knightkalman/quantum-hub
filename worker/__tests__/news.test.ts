@@ -174,6 +174,42 @@ describe("News parsing, sanitization, and classification", () => {
     expect(atomItems[0].publication_date).toBe("2026-12-20");
   });
 
+  it("does not swallow items when feeds include self-closing media:content and content:encoded tags", async () => {
+    const wpSource: NewsSource = {
+      ...NATURE_SOURCE,
+      source_id: "the_quantum_insider",
+      publisher: "Resonance",
+      format: "rss2",
+      allowed_domains: ["thequantuminsider.com"],
+      feed_url: "https://thequantuminsider.com/feed/",
+    };
+    const wpXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <item>
+      <title>First quantum chip milestone</title>
+      <link>https://thequantuminsider.com/2026/12/26/first/</link>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[Short excerpt 1]]></description>
+      <media:content url="https://thequantuminsider.com/img1.jpg" medium="image" />
+      <content:encoded><![CDATA[<p>Full body 1</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Second quantum AI decoder breakthrough</title>
+      <link>https://thequantuminsider.com/2026/12/27/second/</link>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[Short excerpt 2]]></description>
+      <media:content url="https://thequantuminsider.com/img2.jpg" medium="image" />
+      <content:encoded><![CDATA[<p>Full body 2</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>`;
+    const items = await parseNewsRss(wpSource, wpXml, "2026-12-27T15:00:00Z", "wp-run");
+    expect(items).toHaveLength(2);
+    expect(items[0].title).toBe("First quantum chip milestone");
+    expect(items[1].title).toBe("Second quantum AI decoder breakthrough");
+  });
+
   it("rejects malformed/truncated XML explicitly", async () => {
     await expect(
       parseNewsRss(NATURE_SOURCE, "<broken", "2026-10-17T00:00:00Z", "r1"),

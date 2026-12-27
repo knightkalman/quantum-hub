@@ -13,9 +13,9 @@ export const MAX_NEWS_ITEMS_PER_SOURCE = 250;
 export const MAX_NEWS_ITEMS_PER_FETCH = 150;
 
 export const NEWS_USER_AGENT =
-  "QuantumHubNews/1.0 (https://quantum-hub.vepner.com; metadata-only collector)";
+  "QuantumHubNews/1.0 (https://quantum-hub.vepner.com; mailto:quantum-hub@vepner.com)";
 export const EVENTS_USER_AGENT =
-  "QuantumHubEvents/1.0 (https://quantum-hub.vepner.com; metadata-only collector)";
+  "QuantumHubEvents/1.0 (https://quantum-hub.vepner.com; mailto:quantum-hub@vepner.com)";
 
 export type DatePrecision = "day" | "month" | "year" | "unknown";
 
