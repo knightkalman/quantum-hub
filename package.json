@@ -1,0 +1,26 @@
+{
+  "name": "quantum-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_OPTIONS='--import ./scripts/node-ts-loader.mjs' cf dev",
+    "build": "NODE_OPTIONS='--import ./scripts/node-ts-loader.mjs' cf build",
+    "deploy": "NODE_OPTIONS='--import ./scripts/node-ts-loader.mjs' cf deploy",
+    "deploy:prebuilt": "NODE_OPTIONS='--import ./scripts/node-ts-loader.mjs' cf deploy --prebuilt",
+    "preview:deploy": "NODE_OPTIONS='--import ./scripts/node-ts-loader.mjs' cf previews deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@types/node": "^22.19.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "cf": "^1.4.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

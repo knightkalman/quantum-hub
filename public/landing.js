@@ -81,25 +81,16 @@ function safeUrl(value) {
   }
 }
 
-async function loadHomePreviews() {
-  const newsContainer = document.querySelector("#home-news-preview");
-  const eventsContainer = document.querySelector("#home-events-preview");
-  const newsCountEl = document.querySelector("#stat-news-count");
-  const eventsCountEl = document.querySelector("#stat-events-count");
-
-  try {
-    const res = await fetch("./news/news.json");
-    if (res.ok) {
-      const data = await res.json();
-      const items = Array.isArray(data.items) ? data.items : [];
-      if (newsCountEl && items.length > 0) {
-        newsCountEl.textContent = String(items.length);
-      }
-      if (newsContainer) {
-        const top = items.slice(0, 5);
-        newsContainer.innerHTML = top
-          .map(
-            (item) => `
+function renderNewsPreview(newsContainer, newsCountEl, items, totalCount) {
+  const total = typeof totalCount === "number" ? totalCount : items.length;
+  if (newsCountEl && total > 0) {
+    newsCountEl.textContent = String(total);
+  }
+  if (newsContainer) {
+    const top = items.slice(0, 5);
+    newsContainer.innerHTML = top
+      .map(
+        (item) => `
           <a class="live-item" href="${escapeHtml(safeUrl(item.source_url))}" target="_blank" rel="noopener noreferrer">
             <div class="live-item-meta">
               <span>${escapeHtml(CATEGORY_LABELS[item.category] || item.category)}</span>
@@ -108,9 +99,88 @@ async function loadHomePreviews() {
             <p class="live-item-title">${escapeHtml(item.title)}</p>
             <p class="live-item-sub">${escapeHtml(item.publisher)}</p>
           </a>`
-          )
-          .join("");
+      )
+      .join("");
+  }
+}
+
+function renderEventsPreview(eventsContainer, eventsCountEl, items, totalCount, alreadySorted) {
+  const total = typeof totalCount === "number" ? totalCount : items.length;
+  if (eventsCountEl && total > 0) {
+    eventsCountEl.textContent = String(total);
+  }
+  if (eventsContainer) {
+    let ordered = items;
+    if (!alreadySorted) {
+      const todayIso = new Date().toISOString().slice(0, 10);
+      ordered = [...items].sort((a, b) => {
+        const da = a.publication_date || "";
+        const db = b.publication_date || "";
+        const aUp = !da || da >= todayIso;
+        const bUp = !db || db >= todayIso;
+        if (aUp !== bUp) return aUp ? -1 : 1;
+        if (!da && !db) return 0;
+        if (!da) return 1;
+        if (!db) return -1;
+        return aUp ? da.localeCompare(db) : db.localeCompare(da);
+      });
+    }
+    const top = ordered.slice(0, 5);
+    eventsContainer.innerHTML = top
+      .map(
+        (item) => `
+          <a class="live-item" href="${escapeHtml(safeUrl(item.source_url))}" target="_blank" rel="noopener noreferrer">
+            <div class="live-item-meta">
+              <span>${escapeHtml((item.location || "global").toUpperCase())}</span>
+              <span>${escapeHtml(item.publication_date_raw || item.publication_date || "Upcoming")}</span>
+            </div>
+            <p class="live-item-title">${escapeHtml(item.title)}</p>
+            <p class="live-item-sub">${escapeHtml(item.publisher)}</p>
+          </a>`
+      )
+      .join("");
+  }
+}
+
+async function loadHomePreviews() {
+  const newsContainer = document.querySelector("#home-news-preview");
+  const eventsContainer = document.querySelector("#home-events-preview");
+  const newsCountEl = document.querySelector("#stat-news-count");
+  const eventsCountEl = document.querySelector("#stat-events-count");
+
+  // Prefer the lightweight Worker preview endpoint (~3 KB) over downloading full feeds.
+  try {
+    const previewRes = await fetch("./api/preview");
+    if (previewRes.ok) {
+      const preview = await previewRes.json();
+      const hasNews = preview && preview.news && Array.isArray(preview.news.items);
+      const hasEvents = preview && preview.events && Array.isArray(preview.events.items);
+      if (hasNews) {
+        renderNewsPreview(newsContainer, newsCountEl, preview.news.items, preview.news.total);
       }
+      if (hasEvents) {
+        renderEventsPreview(
+          eventsContainer,
+          eventsCountEl,
+          preview.events.items,
+          preview.events.total,
+          true
+        );
+      }
+      if (hasNews && hasEvents) {
+        return;
+      }
+    }
+  } catch {
+    // Fall back to static JSON feeds (e.g. local python -m http.server preview).
+  }
+
+  try {
+    const res = await fetch("./news/news.json");
+    if (res.ok) {
+      const data = await res.json();
+      const items = Array.isArray(data.items) ? data.items : [];
+      renderNewsPreview(newsContainer, newsCountEl, items, items.length);
     }
   } catch {
     if (newsContainer) {
@@ -123,37 +193,7 @@ async function loadHomePreviews() {
     if (res.ok) {
       const data = await res.json();
       const items = Array.isArray(data.items) ? data.items : [];
-      if (eventsCountEl && items.length > 0) {
-        eventsCountEl.textContent = String(items.length);
-      }
-      if (eventsContainer) {
-        const todayIso = new Date().toISOString().slice(0, 10);
-        const sorted = [...items].sort((a, b) => {
-          const da = a.publication_date || "";
-          const db = b.publication_date || "";
-          const aUp = !da || da >= todayIso;
-          const bUp = !db || db >= todayIso;
-          if (aUp !== bUp) return aUp ? -1 : 1;
-          if (!da && !db) return 0;
-          if (!da) return 1;
-          if (!db) return -1;
-          return aUp ? da.localeCompare(db) : db.localeCompare(da);
-        });
-        const top = sorted.slice(0, 5);
-        eventsContainer.innerHTML = top
-          .map(
-            (item) => `
-          <a class="live-item" href="${escapeHtml(safeUrl(item.source_url))}" target="_blank" rel="noopener noreferrer">
-            <div class="live-item-meta">
-              <span>${escapeHtml((item.location || "global").toUpperCase())}</span>
-              <span>${escapeHtml(item.publication_date_raw || item.publication_date || "Upcoming")}</span>
-            </div>
-            <p class="live-item-title">${escapeHtml(item.title)}</p>
-            <p class="live-item-sub">${escapeHtml(item.publisher)}</p>
-          </a>`
-          )
-          .join("");
-      }
+      renderEventsPreview(eventsContainer, eventsCountEl, items, items.length, false);
     }
   } catch {
     if (eventsContainer) {
