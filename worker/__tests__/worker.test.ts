@@ -250,4 +250,25 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
     expect(res.headers.get("Cache-Control")).toBe("no-store");
     expect(await res.json()).toEqual({ status: "ok", news: null, events: null });
   });
+
+  it("dispatches RefreshFeedsWorkflow from Free-plan Cron Triggers", async () => {
+    const kv = createMemoryKv();
+    const env = { ASSETS: createMockAssets({}), QUANTUM_DATA: kv } as unknown as Env;
+    const createSpy = vi.fn(async () => ({ id: "wf-cron-1" }));
+    const ctx = createMockCtx(createSpy);
+
+    await worker.scheduled!(
+      { cron: "17 5 * * *", scheduledTime: Date.now(), noRetry() {} } as ScheduledController,
+      env,
+      ctx,
+    );
+    expect(createSpy).toHaveBeenCalledWith({ params: { target: "news" } });
+
+    await worker.scheduled!(
+      { cron: "47 5 * * *", scheduledTime: Date.now(), noRetry() {} } as ScheduledController,
+      env,
+      ctx,
+    );
+    expect(createSpy).toHaveBeenCalledWith({ params: { target: "events" } });
+  });
 });

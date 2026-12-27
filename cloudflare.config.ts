@@ -1,4 +1,4 @@
-import { bindings, defineConfig, exports } from "cf/config";
+import { bindings, defineConfig, exports, triggers } from "cf/config";
 import * as entrypoint from "./worker/index.ts" with { type: "cf-worker" };
 
 export default defineConfig({
@@ -18,6 +18,10 @@ export default defineConfig({
       traces: { enabled: true, headSamplingRate: 0.05 },
       issues: { enabled: true },
     },
+    triggers: [
+      triggers.scheduled({ schedule: "17 5 * * *" }),
+      triggers.scheduled({ schedule: "47 5 * * *" }),
+    ],
     env: {
       ASSETS: bindings.assets(),
       QUANTUM_DATA: bindings.kv({ id: "84a8193bb4134d679a0d95cfe4343dec" }),
@@ -25,7 +29,6 @@ export default defineConfig({
     exports: {
       RefreshFeedsWorkflow: exports.workflow({
         name: "quantum-hub-refresh",
-        schedules: ["17 5 * * *", "47 5 * * *"],
       }),
     },
   },

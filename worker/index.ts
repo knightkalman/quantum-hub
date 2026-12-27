@@ -18,6 +18,7 @@ import type {
 } from "./shared/types.ts";
 import {
   RefreshFeedsWorkflow,
+  resolveRefreshTarget,
   type RefreshTarget,
 } from "./workflows/refresh.ts";
 
@@ -325,5 +326,25 @@ export default {
     }
 
     return env.ASSETS.fetch(request);
+  },
+
+  async scheduled(
+    controller: ScheduledController,
+    _env: Env,
+    ctx: ExecutionContext,
+  ): Promise<void> {
+    const target = resolveRefreshTarget(undefined, controller.cron);
+    const instance = await ctx.exports.RefreshFeedsWorkflow.create({
+      params: { target },
+    });
+    console.log(
+      JSON.stringify({
+        message: "scheduled_refresh_triggered",
+        cron: controller.cron,
+        scheduledTime: controller.scheduledTime,
+        target,
+        instanceId: instance.id,
+      }),
+    );
   },
 } satisfies ExportedHandler<Env>;
