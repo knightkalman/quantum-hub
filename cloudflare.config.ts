@@ -7,7 +7,7 @@ export default defineConfig({
     entrypoint,
     compatibilityDate: "2026-12-27",
     compatibilityFlags: ["nodejs_compat"],
-    domains: ["quantum-hub.vepner.com"],
+    domains: ["quantum.vepner.com", "quantum-hub.vepner.com"],
     assets: {
       htmlHandling: "auto-trailing-slash",
       runWorkerFirst: ["/news/news.json", "/events/events.json", "/api/*"],

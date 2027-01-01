@@ -5,7 +5,7 @@
       "source_id": "quantum_curated_conferences",
       "name": "Quantum Hub Curated Global Conferences",
       "publisher": "Quantum Hub Registry",
-      "feed_url": "https://quantum-hub.vepner.com/",
+      "feed_url": "https://quantum.vepner.com/",
       "source_type": "community_directory",
       "format": "json",
       "allowed_domains": [
@@ -177,7 +177,7 @@
       "update_cadence": "curated & updated continuously",
       "permitted_collection_method": "Curated registry of official primary conference websites and community submissions.",
       "terms_notes": "Links directly to official conference organizers and academic institutions.",
-      "terms_url": "https://quantum-hub.vepner.com/",
+      "terms_url": "https://quantum.vepner.com/",
       "trust_tier": "curated_primary_directory",
       "enabled": true,
       "last_checked_date": "2026-12-09"

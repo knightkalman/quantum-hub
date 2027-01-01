@@ -2,7 +2,7 @@
 
 An open, source-led knowledge platform uniting quantum computing, quantum physics, quantum mechanics, and quantum-AI research news, global scientific conferences, and architectural intelligence.
 
-Hosted on Cloudflare Workers at: [https://quantum-hub.vepner.com/](https://quantum-hub.vepner.com/)
+Hosted on Cloudflare Workers at: [https://quantum.vepner.com/](https://quantum.vepner.com/)
 
 ## Overview
 
@@ -13,7 +13,7 @@ Quantum Hub integrates:
 
 ## Architecture & Cloudflare Automation
 
-- **Static Site + API (`worker/index.ts`, `cloudflare.config.ts`)**: Deployed as a single Cloudflare Worker with Workers Static Assets (`public/`) on custom domain `quantum-hub.vepner.com`. Static HTML, CSS, JS, and images are served directly from Cloudflare's edge; only `/news/news.json`, `/events/events.json`, and `/api/*` invoke the Worker.
+- **Static Site + API (`worker/index.ts`, `cloudflare.config.ts`)**: Deployed as a single Cloudflare Worker with Workers Static Assets (`public/`) on custom domain `quantum.vepner.com`. Static HTML, CSS, JS, and images are served directly from Cloudflare's edge; only `/news/news.json`, `/events/events.json`, and `/api/*` invoke the Worker.
 - **Scheduled Content Refresh (`worker/workflows/refresh.ts`)**: Two Free-plan Worker Cron Triggers (`17 5 * * *` UTC for news, `47 5 * * *` UTC for events) start a durable Cloudflare Workflow (`RefreshFeedsWorkflow`). Each upstream source runs in its own isolated step with exponential retries and writes rolling state, published feeds, and precomputed homepage previews to **Workers KV** (`QUANTUM_DATA`)—without committing bot updates to Git or consuming GitHub Actions minutes.
 - **Continuous Deployment**: Connected to **Cloudflare Workers Builds** on `main` (`npm test && npm run build` -> `npm run deploy:prebuilt`), with automatic PR preview deployments and zero GitHub Actions usage.
 - **Source Registries & Community Submissions**: `news/sources.json`, `events/sources.json`, and `events/submissions/*.json` are bundled at build time. Pull requests adding conference JSON files to `events/submissions/` deploy automatically upon merge.
@@ -50,7 +50,7 @@ Quantum Hub integrates:
 `POST /api/refresh?target=news|events|all` is disabled by default (`503`) unless a `REFRESH_TOKEN` Worker secret is configured:
 ```bash
 npx wrangler secret put REFRESH_TOKEN --name quantum-hub
-curl -X POST "https://quantum-hub.vepner.com/api/refresh?target=all" \
+curl -X POST "https://quantum.vepner.com/api/refresh?target=all" \
   -H "Authorization: Bearer <REFRESH_TOKEN>"
 ```
 

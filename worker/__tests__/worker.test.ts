@@ -144,7 +144,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
 
     // 1. Empty KV falls back to static seed
     const seedRes = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/news/news.json"),
+      new Request("https://quantum.vepner.com/news/news.json"),
       env,
       ctx,
     );
@@ -154,7 +154,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
 
     // 2. Empty KV /api/preview still builds preview from static seeds
     const seedPreviewRes = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/api/preview"),
+      new Request("https://quantum.vepner.com/api/preview"),
       env,
       ctx,
     );
@@ -172,7 +172,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
     const { etag } = await putJsonWithEtag(kv, KV_KEYS.newsFeed, liveFeed, "2026-12-27T06:00:00Z");
 
     const kvRes = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/news/news.json"),
+      new Request("https://quantum.vepner.com/news/news.json"),
       env,
       ctx,
     );
@@ -181,7 +181,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
     expect(kvRes.headers.get("ETag")).toBe(etag);
 
     const notModified = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/news/news.json", {
+      new Request("https://quantum.vepner.com/news/news.json", {
         headers: { "If-None-Match": etag },
       }),
       env,
@@ -201,7 +201,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
 
     // Fail-closed when REFRESH_TOKEN is unset
     const disabled = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/api/refresh", { method: "POST" }),
+      new Request("https://quantum.vepner.com/api/refresh", { method: "POST" }),
       baseEnv,
       ctx,
     );
@@ -211,7 +211,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
 
     // Missing/wrong token rejected with 401
     const unauth = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/api/refresh", {
+      new Request("https://quantum.vepner.com/api/refresh", {
         method: "POST",
         headers: { Authorization: "Bearer wrong-token" },
       }),
@@ -222,7 +222,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
 
     // Valid token triggers Workflow and returns 202
     const ok = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/api/refresh?target=news", {
+      new Request("https://quantum.vepner.com/api/refresh?target=news", {
         method: "POST",
         headers: { Authorization: "Bearer super-secret-token" },
       }),
@@ -242,7 +242,7 @@ describe("Worker HTTP routes & Workflow target resolution", () => {
     const kv = createMemoryKv();
     const env = { ASSETS: createMockAssets({}), QUANTUM_DATA: kv } as unknown as Env;
     const res = await worker.fetch!(
-      new Request("https://quantum-hub.vepner.com/api/health"),
+      new Request("https://quantum.vepner.com/api/health"),
       env,
       createMockCtx(),
     );

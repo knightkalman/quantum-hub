@@ -652,7 +652,7 @@ export function buildOpenAlexWorksUrl(source: EventSource, now: Date = new Date(
     filter: `from_publication_date:${fromDate}`,
     "per-page": String(maxResults),
     sort: "publication_date:desc",
-    mailto: "quantum-hub@vepner.com",
+    mailto: "quantum@vepner.com",
   });
   return `${endpoint}?${params}`;
 }
